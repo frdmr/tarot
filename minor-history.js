@@ -1,0 +1,63 @@
+export const minorHistorical={
+Wands:[
+"Initiation, invention, enterprise, origin, birth and possible inheritance; reversed deterioration, collapse or joy overshadowed by difficulty.",
+"Waite explicitly describes incompatible alternatives: fortune and grandeur versus suffering, sorrow and humiliation. Reversal ranges from wonder and surprise to fear and trouble.",
+"Established capacity, trade, discovery and useful commercial collaboration; reversed the cessation of hardship or disappointment.",
+"Refuge, rural life, harvest celebration, peaceful agreement and prosperity. Reversal retains favorable associations, including increase and adornment.",
+"Mock combat, competitive pursuit of wealth and sometimes material gain; reversed litigation, disagreements, deceit and contradiction.",
+"Public triumph, favorable tidings and fulfilled expectations; reversed fear, disloyalty, betrayal and uncertain postponement.",
+"Courage, advantageous position, argument and commercial rivalry; reversed confusion, embarrassment, anxiety and a warning against indecision.",
+"Rapid developments, urgent messages, movement toward completion and romantic attraction; reversed jealousy, guilt and interpersonal quarrels.",
+"Strength when opposed, with associated postponement or interrupted activity; reversed impediments, hardship and calamity.",
+"Burden or oppression, including the burdens accompanying success; alternatively misrepresentation and treachery. Reversed complications, setbacks and intrigue.",
+"A trustworthy messenger, admirer or bearer of family news; reversed upsetting announcements, indecision and instability.",
+"Travel, absence, departure and relocation; reversed fracture, interruption and disagreement.",
+"An honorable, affectionate person with favorable business associations; reversed useful and economical conduct, but also jealousy or dishonesty in certain card combinations.",
+"An honest, conscientious and friendly person, sometimes unexpected inheritance news; reversed a basically good but strict or austere character."
+],Cups:[
+"Emotional satisfaction, nourishment, fertility, a hospitable abode and sacramental associations; reversed insincerity, change and instability.",
+"Affection, passion, friendship, agreement and sympathy. Waite gives no separate reversed meaning in this Part III section 2 entry; modern reversed readings are editorial.",
+"Successful completion, communal enjoyment, consolation and healing; reversed dispatch, completion or excess in sensual pleasure.",
+"Satiety, weariness, aversion and imagined vexation, with mixed enjoyment; reversed fresh experiences, teaching and acquaintances.",
+"Loss with some resources remaining, inheritance falling short of expectations and sometimes troubled marriage; reversed news, relationships, ancestry, return or misguided plans.",
+"Memories, childhood and pleasures associated with the past, alternatively unfamiliar relations and surroundings; reversed renewal and forthcoming circumstances.",
+"Imaginative visions and insubstantial attainment; reversed desire, intention, determination and undertaking.",
+"Decline or reduced significance of an undertaking, although Waite records conflicting favorable readings; reversed happiness, festivity and enjoyment.",
+"Agreement, satisfaction, comfort, victory and benefit; reversed loyalty and freedom, but alternative readings include errors and defects.",
+"Full emotional satisfaction, friendship, human affection, one's locality or someone managing the querent's affairs; reversed counterfeit repose, indignation and violence.",
+"A helpful or studious youth, communication, reflection and business application; reversed inclination, attachment, seduction and deception.",
+"Arrival, a messenger, advances, invitations and proposals; reversed contrivance, double-dealing or fraud.",
+"Devotion, insightful affection, accomplishment, happiness and wisdom; reversed inconsistent accounts, ranging from goodness to untrustworthiness and dishonor.",
+"A responsible, helpful person, fairness, professional activity and creative understanding; reversed dishonesty, unfair demands, scandal and material loss."
+],Swords:[
+"Victory, extreme intensity and force expressed through affection or hostility; reversed destructive consequences, or in an alternate account conception and increase.",
+"Qualified equilibrium, courage, friendship and possible affection; reversed imposture, falsehood and disloyalty.",
+"Separation, absence, delay, division and disruption; reversed mistaken judgment, confusion, loss and disordered thought.",
+"Watchfulness, retreat, isolation, exile and funerary imagery; reversed careful management, economy, precaution and a testament.",
+"Disgrace, destruction, loss and revocation; reversed similar meanings, with burial and funerary associations.",
+"Water travel, a route, envoy, commission or useful expedient; reversed confession, disclosure or, in one account, romantic proposal.",
+"An attempt, plan, wish or confidence, with contradictory associations of annoyance and unsuccessful plans; reversed counsel, instruction or slander.",
+"Temporary restriction, troubling news, crisis, criticism, constrained power and conflict; reversed difficulty, opposition, unexpected trouble and treachery.",
+"Desolation, failure, disappointment, delay and despair, with other historically severe associations; reversed confinement, suspicion, doubt, fear and shame.",
+"Affliction, suffering and sadness; Waite expressly does not identify it particularly with violent death. Reversed temporary gain, favor or authority.",
+"Supervision, surveillance, watchfulness and investigation; reversed harmful expressions of these qualities, unforeseen events and lack of preparation.",
+"Ability, courage, defense, anger, rivalry and destruction; reversed rashness, incapacity and excess. Historical fatality associations are not adopted as predictions.",
+"Separation, bereavement, absence, deprivation and mourning; reversed prejudice, malice, contrivance and deceit.",
+"Judgment, command, authority, law and martial intelligence; reversed cruelty, perfidy and malicious intention."
+],Pentacles:[
+"Satisfaction, happiness, material comfort and rapid tidings; reversed harmful aspects of wealth, unfavorable news, or great riches whose benefit is uncertain.",
+"Amusement on one hand, written messages, obstacles and agitation on the other; reversed simulated enjoyment, handwriting and financial documents.",
+"Occupation, skill and labor, also social renown; reversed inferior workmanship, pettiness or weakness.",
+"Security of possessions, holding on to resources, gifts and inheritance; reversed uncertainty, delay and resistance.",
+"Material difficulty and deprivation, but incompatible alternative associations with lovers and affinity; reversed chaos, discord and wastefulness.",
+"Gifts, gratification, attention, vigilance and present prosperity; reversed acquisitiveness, envy, desire and illusion.",
+"Trade, money and exchange, with contradictory alternatives of quarrel or innocence and ingenuity; reversed apprehension regarding a proposed loan.",
+"Employment, commissions and skill in development; reversed frustrated ambition, vanity, excessive exaction or cleverness used for intrigue.",
+"Prudence, safety, achievement and discernment; reversed deceit, canceled undertakings and bad faith.",
+"Gain, family affairs, ancestry, records and the family residence; reversed chance, loss or theft, with alternative gifts, dowry and pension.",
+"Study, application, reflection, messages and management; reversed dissipation, extravagance and unwelcome news.",
+"Practical service, responsibility and integrity; reversed inertia, idleness, discouragement or carelessness.",
+"Abundance, generosity, security and freedom; reversed suspicion, fear, uncertainty and distrust.",
+"Courage, business aptitude, practical intelligence and success, sometimes mathematical talent; reversed corruption, weakness, perversity and peril."
+]};
+export const minorSourcePages={Wands:'170\u2013197',Cups:'198\u2013225',Swords:'226\u2013253',Pentacles:'254\u2013282'};

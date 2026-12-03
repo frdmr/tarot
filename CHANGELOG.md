@@ -7,3 +7,6 @@ Added card-specific profiles, longer upright and reversed readings, historical s
 
 ## 0.2.1 - Major Arcana editorial revision
 Replaced shared interpretive prose for all 22 trumps with independently authored essays; audited historical associations against Waite Part III section 3.
+
+## 0.2.2 - Minor Arcana editorial revision
+Rewrote all 56 minor cards with independent upright and reversed essays, individual supplementary reflections, card-specific contextual material and historical source audit.
