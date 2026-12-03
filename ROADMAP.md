@@ -7,3 +7,5 @@
 6. Full production visual and accessibility testing before deployment.
 
 Content pass: 78 long-form profiles now meet word-count ranges using a hybrid of individual and shared prose; remaining editorial tasks are independent prose refinement, detailed card-by-card historical verification, and richer position-specific context.
+
+Major Arcana independent essay and historical audit complete. Next: Wands, Cups, Swords and Pentacles independent writing and Waite Part III section 2/4 audit.
