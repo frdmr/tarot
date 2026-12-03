@@ -10,3 +10,6 @@ Replaced shared interpretive prose for all 22 trumps with independently authored
 
 ## 0.2.2 - Minor Arcana editorial revision
 Rewrote all 56 minor cards with independent upright and reversed essays, individual supplementary reflections, card-specific contextual material and historical source audit.
+
+## 0.3.0 - Position-aware interpretation and reading synthesis
+Added role-specific interpretations, spread-specific semantic links, pairwise theme comparisons, pattern analysis, optional dignity overlay and synthesis in Markdown reports.

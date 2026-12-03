@@ -1,6 +1,6 @@
 import fs from 'node:fs';import {spawnSync} from 'node:child_process';
 if(process.env.CF_PAGES==='1')spawnSync(process.execPath,['download-artwork.js'],{stdio:'inherit'});
-const parts=['minor-history.js','minor-additions.js','minor-essays.js','major-history.js','major-essays.js','major-notes.js','minor-notes.js','profiles.js','cards.js','artwork.js','spreads.js','engine.js','app.v1.js'];
+const parts=['minor-history.js','minor-additions.js','minor-essays.js','major-history.js','major-essays.js','major-notes.js','minor-notes.js','profiles.js','cards.js','artwork.js','spreads.js','engine.js','reading-synthesis.js','app.v1.js'];
 const code=parts.map(f=>fs.readFileSync(f,'utf8').replace(/import \{[^}]+\} from '[^']+';/gm,'').replace(/^export /gm,'')).join('\n');
 const wrapped="(()=>{try{\n"+code+"\n}catch(error){console.error(error);document.getElementById('app').textContent='Reading table could not start: '+error.message}})();";
 fs.writeFileSync('app.bundle.v2.js',wrapped);

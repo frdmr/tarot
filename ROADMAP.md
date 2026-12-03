@@ -11,3 +11,5 @@ Content pass: 78 long-form profiles now meet word-count ranges using a hybrid of
 Major Arcana independent essay and historical audit complete. Next: Wands, Cups, Swords and Pentacles independent writing and Waite Part III section 2/4 audit.
 
 All 78 cards independently rewritten and primary historical associations audited against Waite Part III sections 2 and 3. Next: audit additional section 4 variants, improve detailed position-aware meanings and synthesis, add more precise esoteric citations and artwork verification.
+
+0.3.0: position-aware interpretation, semantic spread links, pattern synthesis, clarifiers and optional pairwise elemental dignities implemented. Remaining: richer card-pair narratives, expanded Major elemental mapping, full journal statistics, Fool journey, visual spread authoring and mobile testing.

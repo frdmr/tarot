@@ -9,3 +9,5 @@ Historical association reference: A. E. Waite, The Pictorial Key to the Tarot, P
 Major Arcana historical audit: Waite, The Pictorial Key to the Tarot, Part III section 3, first and second pages as digitized in https://www.willemwitteveen.com/wp-content/uploads/2018/12/The-Pictorial-Key-to-the-Tarot.pdf (PDF pages 110-111). All 22 historical summaries are paraphrases; editorial essays are independently authored.
 
 Minor Arcana historical audit: Waite, The Pictorial Key to the Tarot (1911), Part III section 2, Wands pp. 170\u2013197, Cups pp. 198\u2013225, Swords pp. 226\u2013253, Pentacles pp. 254\u2013282. Transcription of the original text: https://theimaginalis.com/library/pictorial-key-to-the-tarot/the-suit-of-wands/ and corresponding the-suit-of-cups/, the-suit-of-swords/, the-suit-of-pentacles/. Part III section 4 additional variants remain a future research pass.
+
+Elemental dignity overlay: simplified pairwise adaptation of Golden Dawn elemental affinity principles discussed in Book T; it deliberately does not claim to reproduce the Opening of the Key or full traditional triad method.
