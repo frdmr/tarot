@@ -1,0 +1,3 @@
+# Sources
+Pamela Colman Smith and Arthur Edward Waite, Rider-Waite-Smith deck (1909). Waite, The Pictorial Key to the Tarot (1910; 1922 reprint: https://commons.wikimedia.org/wiki/File:The_Pictorial_Key_to_the_Tarot.pdf).
+Target original image collection: https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies). Scans not yet bundled or individually verified. Interpretations are original editorial summaries informed by familiar traditional themes; no modern guidebook text is reproduced. Major arcana associations follow common Golden Dawn-derived conventions; minor elemental attributions are by suit. Detailed source-by-card verification remains pending.

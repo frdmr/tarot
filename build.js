@@ -1,0 +1,1 @@
+import fs from 'node:fs';const files=['index.html','style.v1.css','app.v1.js','cards.js','spreads.js','engine.js','logo.svg','_headers'];fs.mkdirSync('dist',{recursive:true});for(const f of files)fs.copyFileSync(f,'dist/'+f);if(fs.existsSync('assets'))fs.cpSync('assets','dist/assets',{recursive:true});console.log('Built dist/');
