@@ -1,4 +1,3 @@
 # Content status
-78/78 unique cards have initial distinct symbolism, theme, action and shadow entries. Upright/reversed prose is template-assisted and below the requested length. Minor astrology, deeper contextual writing and source-by-card audit are pending. Images absent pending verified download.
-
-Artwork: all 78 filenames mapped to the consistent TaionWC Pam-A collection. Cloudflare builds attempt to store JPEGs locally; browser fallback uses the same source. Local network blocked direct download.
+All 78 cards have individual symbolism, psychological framing, practical guidance, shadow considerations and historical association summaries. Long-form upright and reversed text is assembled from card-specific editorial components and shared interpretive scaffolding. It satisfies the requested word-count ranges; further independent card-by-card prose revision is recommended. Major Arcana use traditional Golden Dawn path attributions (not Crowley's later Emperor/Star reassignment); numbered minors use Book T decans and Sephiroth. Court correspondences are elemental, not a purported single decan.
+Historical notes are editorial paraphrases and require further page-level verification. Artwork: all 78 original Pam-A file names mapped; live downloads not verified.
