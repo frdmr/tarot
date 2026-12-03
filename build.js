@@ -1,8 +1,13 @@
 import fs from 'node:fs';import {spawnSync} from 'node:child_process';
 if(process.env.CF_PAGES==='1')spawnSync(process.execPath,['download-artwork.js'],{stdio:'inherit'});
-const parts=['minor-history.js','minor-additions.js','minor-essays.js','major-history.js','major-essays.js','major-notes.js','minor-notes.js','profiles.js','cards.js','artwork.js','spreads.js','engine.js','reading-synthesis.js','app.v1.js'];
-const code=parts.map(f=>fs.readFileSync(f,'utf8').replace(/import \{[^}]+\} from '[^']+';/gm,'').replace(/^export /gm,'')).join('\n');
-const wrapped="(()=>{try{\n"+code+"\n}catch(error){console.error(error);document.getElementById('app').textContent='Reading table could not start: '+error.message}})();";
+const parts=['minor-history.js','minor-additions.js','minor-essays.js','major-history.js','major-essays.js','major-notes.js','minor-notes.js','profiles.js','cards.js','artwork.js','alternate-artwork.js','artwork-denied.js','marseille.js','wirth.js','sola-busca.js','thoth.js','decks.js','spreads.js','engine.js','reading-synthesis.js','app.v1.js'];
+// Scope modules independently: different deck files may use the same private names.
+const code=parts.map(f=>{
+  const exports=[];
+  const body=fs.readFileSync(f,'utf8').replace(/import\s*\{([^}]+)\}\s*from\s*['"]\.\/([^'"]+)['"];?/g,(_,bindings,name)=>'const {'+bindings.replace(/\s+as\s+/g,':')+'}=__modules['+JSON.stringify(name)+'];').replace(/\bexport\s+(const|let|var|function|class)\s+(\w+)/g,(_,kind,name)=>{exports.push(name);return kind+' '+name;});
+  return '__modules['+JSON.stringify(f)+']=(()=>{\n'+body+'\nreturn {'+exports.join(',')+'};\n})();';
+}).join('\n');
+const wrapped="(()=>{try{\nconst __modules={};\n"+code+"\n}catch(error){console.error(error);document.getElementById('app').textContent='Reading table could not start: '+error.message}})();";
 fs.writeFileSync('app.bundle.v2.js',wrapped);
 const shell=fs.readFileSync('shell.html','utf8');
 const html=shell.replace('<!-- APP_SCRIPT -->',()=>'<script>'+wrapped.replace(/<\/script/gi,'<\\/script')+'</script>');

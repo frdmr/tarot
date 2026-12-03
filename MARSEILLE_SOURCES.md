@@ -1,0 +1,7 @@
+# Jean Dodal Tarot de Marseille
+
+- [BnF catalogue record CB40918567T](https://catalogue.bnf.fr/ark:/12148/cb40918567t): Lyon, Jean Dodal, between 1701 and 1715; complete 78-card deck of stencil-colored woodcuts, intended for export.
+- [Gallica digitization](https://gallica.bnf.fr/ark:/12148/btv1b10537343h) and [Wikimedia Commons artwork category](https://commons.wikimedia.org/wiki/Category:Tarot_de_Marseille_-_Jean_Dodal): original historical card scans; see HISTORICAL_ARTWORK.md for per-file identity and licensing checks.
+- [Dodal catalogue and printed-title comparison](https://marselia.app/fr/tarot-decks/dodal): supplementary card title reference. Modern French spellings are used for accessibility, with the unnumbered Fool retained as Le Fol and the nameless XIII identified editorially. Justice VIII and Strength XI preserve original Marseille numbering; internal stable IDs are semantic rather than printed numbers.
+
+The readings are original contemporary reflections on the specific iconography, not reproductions of historical cartomancy manuals and not an assertion of Jean Dodal's divinatory intent. The minors use ornamental suit and number patterns rather than RWS narrative associations. No fixed Golden Dawn, Hebrew, planetary or elemental attributions are claimed for this historical edition. The French suit names Bâtons, Coupes, Épées and Deniers are preserved; internal suit grouping is conventional for compatibility with the reading engine. Reversals are optional editorial challenges rather than a documented original system.
