@@ -1,0 +1,354 @@
+[
+  {
+    "id": "anubis",
+    "name": "Anubis",
+    "tradition": "Ancient Egyptian religion",
+    "role": "Guide, funerary protector and embalming deity",
+    "history": "Anubis safeguards the necropolis and the properly prepared body. In mortuary scenes he escorts the deceased and supervises the weighing of the heart before Osiris. His function is preparation and mediation, rather than final sovereignty over the dead.",
+    "attributes": [
+      "Black canid head with erect ears",
+      "Egyptian broad collar and kilt",
+      "Funerary linen",
+      "Balance with heart and Ma'at feather"
+    ],
+    "artDirection": "A dignified jackal-headed Egyptian deity checking the plumb line of a balance beside a linen-wrapped funerary bier. Use an original vertical composition, precise canid anatomy and modest temple architecture. The white feather and black head create the strongest grayscale contrast.",
+    "caution": "Do not depict Anubis as a monstrous executioner or an inevitable predictor of death. The judgment belongs to the wider funerary court.",
+    "sources": [
+      {
+        "title": "Metropolitan Museum of Art — Anubis Amulet",
+        "url": "https://www.metmuseum.org/art/collection/search/548208"
+      },
+      {
+        "title": "Metropolitan Museum of Art — Book of the Dead Papyrus of Tiye",
+        "url": "https://www.metmuseum.org/art/collection/search/551142"
+      }
+    ]
+  },
+  {
+    "id": "wepwawet",
+    "name": "Wepwawet",
+    "tradition": "Ancient Egyptian religion",
+    "role": "Opener of the ways and escort",
+    "history": "The canine deity Wepwawet was associated with opening routes, processions and the cult of Osiris. He escorted Osiris and, by extension, the dead into the underworld. A raised canine standard is especially characteristic of his imagery.",
+    "attributes": [
+      "Alert standing jackal or other long-legged canid",
+      "Papyriform processional standard",
+      "Small sledge and cobras in some standards"
+    ],
+    "artDirection": "A slender erect-eared canid stands atop a tall papyriform standard, silhouetted against an opening monumental doorway. Include a restrained cobra motif below the feet. Do not reproduce a particular museum object.",
+    "caution": "Do not force a zoological species or claim that an uninscribed canid image identifies Wepwawet rather than Anubis; use the standard to distinguish this card.",
+    "sources": [
+      {
+        "title": "Metropolitan Museum of Art — Jackal standard",
+        "url": "https://www.metmuseum.org/art/collection/search/570709"
+      },
+      {
+        "title": "Metropolitan Museum of Art — Figure of a jackal",
+        "url": "https://www.metmuseum.org/art/collection/search/547742"
+      }
+    ]
+  },
+  {
+    "id": "osiris",
+    "name": "Osiris",
+    "tradition": "Ancient Egyptian religion",
+    "role": "Underworld sovereign and presiding judge",
+    "history": "Osiris is a ruler of the Egyptian netherworld and a central figure of death, regeneration and the hoped-for eternal life of the deceased. In the Hall of the Two Truths he presides over the judgment and receives those accepted into his company.",
+    "attributes": [
+      "Mummiform garment",
+      "Royal crook and flail",
+      "Atef crown with ostrich plumes",
+      "Divine braided beard",
+      "Uraeus"
+    ],
+    "artDirection": "Enthroned Osiris wrapped in pale linen, hands crossed on crook and flail, high Atef crown rising against a dark shrine niche. A few fresh shoots at the base may evoke regeneration as an editorial motif.",
+    "caution": "Keep Osiris a sovereign and receiver rather than an ordinary ferryman. Avoid importing unrelated resurrection narratives or presenting ancient judgment literally in the oracle.",
+    "sources": [
+      {
+        "title": "Metropolitan Museum of Art — Figure of Osiris",
+        "url": "https://www.metmuseum.org/art/collection/search/329771"
+      },
+      {
+        "title": "Metropolitan Museum of Art — Judgment before Osiris",
+        "url": "https://www.metmuseum.org/art/collection/search/557657"
+      }
+    ]
+  },
+  {
+    "id": "maat",
+    "name": "Ma'at",
+    "tradition": "Ancient Egyptian religion",
+    "role": "Embodiment of truth, justice and cosmic order",
+    "history": "Ma'at personifies right order, balance and truth. Egyptian funerary texts measure the heart against her figure or feather; her presence establishes the criterion by which the deceased's ethical life is assessed. She is a principle and goddess, not an independently punitive judge.",
+    "attributes": [
+      "Single ostrich feather headdress",
+      "Seated or kneeling Egyptian goddess",
+      "Scale and heart as narrative context"
+    ],
+    "artDirection": "A composed seated woman with one unmistakable long ostrich feather rising from her brow. A symmetrical balance stands quietly in front, its two pans rendered in crisp light; sparse hall architecture strengthens the visual emphasis on equilibrium.",
+    "caution": "Neither Ma'at nor her feather should be confused with the operator of the scale. Avoid European blindfolded Justice imagery or treating moral balance as simplistic cosmic reward.",
+    "sources": [
+      {
+        "title": "Metropolitan Museum of Art — Maat",
+        "url": "https://www.metmuseum.org/art/collection/search/545360"
+      },
+      {
+        "title": "Metropolitan Museum of Art — Judgment before Osiris",
+        "url": "https://www.metmuseum.org/art/collection/search/557657"
+      }
+    ]
+  },
+  {
+    "id": "thoth",
+    "name": "Thoth",
+    "tradition": "Ancient Egyptian religion",
+    "role": "Divine scribe and recorder of judgment",
+    "history": "Thoth is associated with writing, knowledge and intellectual activity. In the funerary judgment he records the outcome and conveys it to Osiris. His connection to Ma'at places accurate testimony and the ordering power of knowledge at the center of his role in passage.",
+    "attributes": [
+      "Ibis head or ibis bird",
+      "Scribal palette",
+      "Reed pen",
+      "Papyrus record"
+    ],
+    "artDirection": "An ibis-headed Egyptian scribe seated in profile, poised above a sheet of papyrus with a reed pen and palette. The judgment scale appears at a distance; focus on the comparison between dark ink and white writing surface.",
+    "caution": "Do not invent meaningless hieroglyphs or imply Thoth independently condemns the dead. No reference to the modern Thoth Tarot artwork.",
+    "sources": [
+      {
+        "title": "Metropolitan Museum of Art — Ibis with maat feather",
+        "url": "https://www.metmuseum.org/art/collection/search/570351"
+      },
+      {
+        "title": "Metropolitan Museum of Art — Judgment before Osiris",
+        "url": "https://www.metmuseum.org/art/collection/search/557657"
+      }
+    ]
+  },
+  {
+    "id": "nephthys",
+    "name": "Nephthys",
+    "tradition": "Ancient Egyptian religion",
+    "role": "Funerary guardian and mourner",
+    "history": "Nephthys is a sister of Osiris and Isis. Alongside Isis she mourns Osiris and safeguards the deceased; their protective images recur on coffins and funerary stelae. Her protective wings and posture of mourning offer a distinct dimension of compassionate attendance rather than escort or judgment.",
+    "attributes": [
+      "Headdress bearing name-signs nb and ḥwt (basket and enclosure)",
+      "Outstretched protective wings in relevant funerary scenes",
+      "Egyptian long garment",
+      "Raised mourning hand or sistrum in attested contexts"
+    ],
+    "artDirection": "A kneeling winged Egyptian goddess at the head of a linen-covered bier. Both the protective bird-wing forms and the name-sign headdress must read clearly; hands raised in an attitude of mourning, with an understated funerary chamber behind.",
+    "caution": "Do not misidentify her as Nut, Isis or Nekhbet. The name-sign headdress is crucial; final iconographic reference should confirm its orientation before generation.",
+    "sources": [
+      {
+        "title": "Metropolitan Museum of Art — Coffin of the Chantress of Amun Ansenmes",
+        "url": "https://www.metmuseum.org/art/collection/search/557208"
+      },
+      {
+        "title": "Metropolitan Museum of Art — Inner Coffin of Henettawy",
+        "url": "https://www.metmuseum.org/art/collection/search/548265?pg=216"
+      },
+      {
+        "title": "Metropolitan Museum of Art — Funerary Stela",
+        "url": "https://www.metmuseum.org/art/collection/search/551152"
+      }
+    ]
+  },
+  {
+    "id": "urshanabi",
+    "name": "Urshanabi",
+    "tradition": "Mesopotamian literature (Epic of Gilgamesh)",
+    "role": "Navigator of the Waters of Death",
+    "history": "In Tablet X, the boatman of Utnapishtim guides the living Gilgamesh on his quest across a dangerous body of water. The journey requires poles to avoid direct contact with the Waters of Death. He does not appear here as an established ferrying deity of ordinary deceased souls.",
+    "attributes": [
+      "Mesopotamian boat",
+      "Long punting poles",
+      "Waters of Death",
+      "Garment rigged as sail or mast in the narrative"
+    ],
+    "artDirection": "A practical, weathered Mesopotamian boatman in a historically plausible garment directing a narrow craft over dark still waters. Several long wooden poles lie within reach. Use an original historically inspired silhouette, not a Greek ferry or a divine halo.",
+    "caution": "The surviving text does not establish a securely identified portrait or standard outfit. Boat construction and clothing are interpretive; the pole and waters are textually grounded. Do not present the ambiguous Stone Things as definitively identified idols.",
+    "sources": [
+      {
+        "title": "University of Chicago, Oriental Institute — The Gilgamesh Epic, Tablet X",
+        "url": "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/misc_gilgamesh.pdf#page=84"
+      },
+      {
+        "title": "Epic of Gilgamesh, Tablet X — text translation",
+        "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab10.htm"
+      }
+    ]
+  },
+  {
+    "id": "ereshkigal",
+    "name": "Ereshkigal",
+    "tradition": "Sumerian and Akkadian religion",
+    "role": "Sovereign of the underworld",
+    "history": "Ereshkigal governs the netherworld. In Inana's descent she commands Neti, the chief doorman, to regulate access through seven gates; the descent confronts Inana with the other realm's laws. Ereshkigal is sovereign of the realm rather than a guide through it.",
+    "attributes": [
+      "Underworld throne (textual)",
+      "Palace Ganzer and seven gates (textual)",
+      "Mesopotamian royal clothing and divine horned crown (reconstruction)"
+    ],
+    "artDirection": "A powerful seated Mesopotamian queen framed by seven receding architectural doorways, rendered like a dramatic stone relief in grayscale. Keep the person clothed and visually distinct from Inanna. The horned headdress is a general Mesopotamian divine convention, not a verified portrait.",
+    "caution": "The deity's specific iconography remains uncertain. Do not identify the British Museum's Burney Relief/Queen of the Night as definitively Ereshkigal or reproduce its owl, talon and wing composition as canonical.",
+    "sources": [
+      {
+        "title": "ORACC, Ancient Mesopotamian Gods and Goddesses — Ereškigal",
+        "url": "https://oracc.museum.upenn.edu/amgg/Listofdeities/Ereshkigal/index.html"
+      },
+      {
+        "title": "University of Oxford ETCSL — Inana's descent to the nether world",
+        "url": "https://etcsl.orinst.ox.ac.uk/section1/tr141.htm"
+      }
+    ]
+  },
+  {
+    "id": "inanna",
+    "name": "Inanna",
+    "tradition": "Sumerian and Akkadian religion",
+    "role": "Underworld traveler and returning deity",
+    "history": "Inanna (Inana), closely associated with the Akkadian Ishtar, is a goddess of sexuality, power and warfare with a liminal role in her descent and return. At the gates of the netherworld she is stripped of her regalia, dies, and can return only through assistance secured by her faithful minister and Enki. Her story is about passage, vulnerability, power and interdependence, not the escort of other dead.",
+    "attributes": [
+      "Turban or crown",
+      "Lapis-lazuli beads",
+      "Pectoral",
+      "Golden ring",
+      "Measuring rod and line",
+      "Seven gates"
+    ],
+    "artDirection": "Standing before a series of dark gateways, the Sumerian goddess wears historically evocative drapery, bead necklace and pectoral, holding a measuring rod and line. A piece of relinquished regalia rests at her feet. Frame the image as an original nonsexual depiction of the descent's loss of power.",
+    "caution": "Use the named Sumerian poem's regalia rather than conflating every later Ishtar attribute; distinguish the narrative descent from universal mystical initiation or a claim of guaranteed rebirth.",
+    "sources": [
+      {
+        "title": "University of Oxford ETCSL — Inana's descent to the nether world",
+        "url": "https://etcsl.orinst.ox.ac.uk/section1/tr141.htm"
+      },
+      {
+        "title": "ORACC, Ancient Mesopotamian Gods and Goddesses — Inana/Ištar",
+        "url": "https://oracc.museum.upenn.edu/amgg/listofdeities/inanaitar/"
+      }
+    ]
+  },
+  {
+    "id": "yama",
+    "name": "Yama",
+    "tradition": "Hindu and Indic traditions",
+    "role": "Lord of mortality and later judge of the dead",
+    "history": "Vedic accounts recognize Yama as the first mortal to die and as king of the departed ancestors. Later traditions develop him as Dharmaraja, the just judge who considers the deeds of the deceased. His distinct historical expressions include rulership of the realm of death and guardianship of the southern direction.",
+    "attributes": [
+      "Buffalo mount",
+      "Noose",
+      "Staff or mace",
+      "Royal garments and ornaments"
+    ],
+    "artDirection": "A dignified human-headed Hindu Yama seated upon a sturdy water buffalo, grasping a staff and coiled noose. Render royal ornament and folded garments with restrained crosshatching; use a temple relief-inspired background. The staff and buffalo distinguish him from Enma.",
+    "caution": "Do not conflate Yama's Hindu representation with Tibetan wrathful buffalo-headed Yamaraja or Japanese Enma. Avoid assigning later punitive judgment to all Vedic understandings.",
+    "sources": [
+      {
+        "title": "Getty Research Institute — Yama iconography record",
+        "url": "https://www.getty.edu/cona/CONAIconographyRecord.aspx?iconid=901000885"
+      },
+      {
+        "title": "Ashmolean Museum — Figure of Yama, god of death on his buffalo",
+        "url": "https://jameelcentre.ashmolean.org/collection/921/object/11438"
+      }
+    ]
+  },
+  {
+    "id": "enma",
+    "name": "Enma",
+    "tradition": "Japanese Buddhism and popular religion",
+    "role": "King and judge of the dead",
+    "history": "Enma is the Japanese development of Yama's underworld role, transmitted through Chinese Buddhist traditions. As a judge in the company of the Ten Kings, he reviews the deceased's deeds in relation to their subsequent rebirth. Japanese imagery presents him in the visual language of judicial authority.",
+    "attributes": [
+      "Judicial robes and official cap",
+      "Desk with paper, brush and inkstone",
+      "Mirror showing deeds in some imagery"
+    ],
+    "artDirection": "Enma seated behind a high judicial desk with official cap and layered East Asian robes. A blank record, inkstone and brush sit before him. A circular mirror held upright in the rear of the composition represents reviewing conduct; omit violent punishments.",
+    "caution": "Do not render him as a Western devil or a separate unrelated equivalent of the Hindu Yama. The mirror belongs to the visual culture of judgment; do not imply universal doctrine across all Buddhist schools.",
+    "sources": [
+      {
+        "title": "Kyoto National Museum — Jizō and the Ten Kings of Hell",
+        "url": "https://www.kyohaku.go.jp/old/eng/theme/floor2_2/past/butsuga_20180612.html"
+      },
+      {
+        "title": "Metropolitan Museum of Art — Hall of Enma, the King of Hell",
+        "url": "https://www.metmuseum.org/art/collection/search/853170"
+      }
+    ]
+  },
+  {
+    "id": "jizo",
+    "name": "Jizō",
+    "tradition": "Japanese Buddhism",
+    "role": "Bodhisattva, protector and rescuer",
+    "history": "Jizō is the Japanese form of Kṣitigarbha, represented as an itinerant monk. His compassion includes aid to those suffering in the afterlife and protection of those who call on him. In particular raigō representations, he descends to meet those passing into the next world, offering a direct example of spiritual accompaniment.",
+    "attributes": [
+      "Shaven head and monk's robes",
+      "Six-ringed priest's staff (shakujō)",
+      "Wish-fulfilling jewel",
+      "Lotus pedestals or descending cloud in raigō imagery"
+    ],
+    "artDirection": "A serene robed monk descends toward a winding path on soft clouds, one hand holding a six-ringed staff and the other a luminous jewel. Use pale grayscale washes inside the engraving style; maintain natural, compassionate expression and a clear silhouette.",
+    "caution": "This is a living sacred Buddhist figure, not an occult demon or judge. Distinguish Japanese Jizō-specific imagery from other regional forms of Kṣitigarbha.",
+    "sources": [
+      {
+        "title": "Metropolitan Museum of Art — Jizō, the Bodhisattva of the Earth Store",
+        "url": "https://www.metmuseum.org/art/collection/search/44891"
+      },
+      {
+        "title": "Nara National Museum — Standing Jizō Bosatsu (raigō form)",
+        "url": "https://www.narahaku.go.jp/english/collection/v-1203-0_0_1.html"
+      }
+    ]
+  },
+  {
+    "id": "meng-po",
+    "name": "Meng Po",
+    "tradition": "Chinese popular religion and folklore",
+    "role": "Caretaker at the threshold of rebirth",
+    "history": "Meng Po, or Old Lady Meng, belongs to Chinese underworld traditions, especially stories about the final transition toward rebirth. Her drink of forgetfulness removes the memory of a previous life before return. The association with Naihe Bridge occurs in popular accounts, but visual and literary details vary.",
+    "attributes": [
+      "Elderly woman",
+      "Bowl of the forgetfulness drink",
+      "Ladle and vessel (interpretive practical implements)",
+      "Bridge or path toward rebirth in popular depictions"
+    ],
+    "artDirection": "A kindly but solemn elder in historically inspired Chinese attire stands by a simple footbridge and presents a bowl. A cauldron and long-handled ladle appear to one side; a path beyond the bridge fades into clear white mist. Mark the landscape and furnishings as imaginative, not fixed canon.",
+    "caution": "The historical chronology and exact standard imagery are less securely documented than the drink itself. Do not equate all Chinese Buddhist or Daoist teachings with this popular narrative, and avoid exotic caricature.",
+    "sources": [
+      {
+        "title": "Bond University research paper — Collective Memory and Forgetting",
+        "url": "https://pure.bond.edu.au/ws/portalfiles/portal/28738360/Collective_Memory_and_Forgetting.pdf#page=24"
+      },
+      {
+        "title": "Popular source overview — Meng Po and the Lady of Forgetfulness (supplemental; primary-source verification pending)",
+        "url": "https://forlore.app/roots/meng-po/"
+      }
+    ]
+  },
+  {
+    "id": "eleleth",
+    "name": "Eleleth",
+    "tradition": "Sethian Gnostic literature",
+    "role": "Luminary, protector and spiritual revealer",
+    "history": "In the Nag Hammadi tractate The Hypostasis of the Archons, Eleleth answers Norea's appeal, intervenes against the rulers and teaches her the origin of her spiritual identity. Described as one of four light-givers, Eleleth is a revelatory guide rather than a figure who escorts the dead.",
+    "attributes": [
+      "Radiant appearance likened to fine metal and snow-white clothing (textual)",
+      "Luminous veil separating realms (narrative context)",
+      "Broken bonds (editorial metaphor, not traditional attribute)"
+    ],
+    "artDirection": "A luminous robed presence separated from a dark lower realm by an opened veil, white garments almost indistinguishable from the surrounding radiant light. Four subtle rays suggest the light-givers; optional broken bonds at the bottom symbolize liberation editorially. The composition should remain abstract and original.",
+    "caution": "No established canonical historical portrait or traditional implement is attested in the cited text. Wings, halo and architecture should not be presented as authenticated Gnostic iconography. The classical Gnostic work must remain distinct from Thelema and contemporary editorial interpretation.",
+    "sources": [
+      {
+        "title": "Claremont Coptic Encyclopedia — Hypostasis of the Archons",
+        "url": "https://ccdl.claremont.edu/digital/collection/cce/id/1001/"
+      },
+      {
+        "title": "The Hypostasis of the Archons, Bentley Layton translation",
+        "url": "https://gnosis.org/naghamm/hypostas.html?%24nmw_trans%24=ext"
+      }
+    ]
+  }
+]

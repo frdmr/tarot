@@ -1,0 +1,369 @@
+[
+  {
+    "id": "hermes",
+    "name": "Hermes",
+    "tradition": "Ancient Greek religion",
+    "role": "Psychopomp and divine herald",
+    "history": "In Odyssey 24 Hermes leads the suitors' shades to the realm of the dead with his wand. His other duties include divine communication, travelers, and crossings. Attic funerary imagery pairs him with Charon without conflating the two offices.",
+    "attributes": [
+      "Herald's staff (kerykeion/caduceus)",
+      "Winged boots or sandals",
+      "Short traveling cloak",
+      "Traveler's hat (petasos)"
+    ],
+    "artDirection": "A youthful, alert herald in traveling cloak, herald's staff held upright, winged footwear and simple Greek road marker. He gestures toward the dim path leading to a riverside ferry, with a distant shade rather than a horror figure. Monochrome linework inspired by Attic composition, not a copied vase.",
+    "caution": "Do not use the single-serpent Rod of Asclepius, modern medical logos, or conflate him with the ferryman. The oracle's teaching is an editorial application, not an ancient divinatory meaning.",
+    "sources": [
+      {
+        "title": "Metropolitan Museum of Art: Terracotta lekythos, Charon, Hermes and youth",
+        "url": "https://www.metmuseum.org/art/collection/search/251043"
+      },
+      {
+        "title": "Theoi: Hermes, with classical citations including Odyssey 24",
+        "url": "https://www.theoi.com/Olympios/Hermes.html"
+      }
+    ]
+  },
+  {
+    "id": "charon",
+    "name": "Charon",
+    "tradition": "Ancient Greek religion",
+    "role": "Ferryman of the dead",
+    "history": "Charon transports the deceased across an underworld river, commonly identified as Acheron; Hermes may bring the soul to his ferry. Literary descriptions later emphasize the payment of a fare. A fifth-century Attic lekythos shows him in workman's clothing rather than as a skeleton.",
+    "attributes": [
+      "Skiff or ferry",
+      "Oar or punting pole",
+      "Exomis (one-shoulder workman's tunic)",
+      "Narrow-brimmed cap",
+      "Small obol or fare coin (symbolic)"
+    ],
+    "artDirection": "A stern but ordinary ferryman, standing in a small wooden skiff and extending an oar across a dark, quiet river. One-shoulder tunic and workman's cap, reed-fringed opposite shore, discreet coin at edge of composition.",
+    "caution": "Avoid treating a coin in every Greek burial as universal, or naming every underworld river Styx. Do not depict him as a hooded skeleton, which belongs to later personifications of Death.",
+    "sources": [
+      {
+        "title": "Metropolitan Museum of Art: Terracotta lekythos, Charon, Hermes and youth",
+        "url": "https://www.metmuseum.org/art/collection/search/251043"
+      },
+      {
+        "title": "Theoi: Charon, classical passages on ferry and fare",
+        "url": "https://www.theoi.com/Khthonios/Kharon.html"
+      }
+    ]
+  },
+  {
+    "id": "hecate",
+    "name": "Hecate",
+    "tradition": "Ancient Greek religion",
+    "role": "Liminal guardian and torch-bearing mediator",
+    "history": "Hecate is associated with crossroads, magic, and ghosts; in the tradition of Persephone's return she is among the torch-bearing companions. Classical and Hellenistic images may depict her in a three-bodied form. Her wider cult was not restricted to death.",
+    "attributes": [
+      "Torches",
+      "Threefold figure or triple statue",
+      "Crossroads",
+      "Long chiton and mantle"
+    ],
+    "artDirection": "Three coherent, connected views of a robed goddess at a junction of three paths, torches casting white highlights. A dark moonlit horizon and small pathway stones; avoid a jumble of generalized occult symbols.",
+    "caution": "A key is a familiar later or variable attribute; torch and triple crossroad imagery have stronger evidence in the selected sources. Three distinct maiden/mother/crone ages are a modern reading, not automatically ancient iconography.",
+    "sources": [
+      {
+        "title": "Metropolitan Museum of Art: Wooden statuette of Hekate",
+        "url": "https://www.metmuseum.org/art/collection/search/253575"
+      },
+      {
+        "title": "Metropolitan Museum of Art: Persephone Painter, bell-krater",
+        "url": "https://www.metmuseum.org/art/collection/search/252973"
+      }
+    ]
+  },
+  {
+    "id": "cerberus",
+    "name": "Cerberus",
+    "tradition": "Ancient Greek mythology",
+    "role": "Guardian of the underworld entrance",
+    "history": "Kerberos guards the entrance to Hades, preventing the unauthorized departure of the dead. Herakles' final labor involves bringing him out of the underworld. Apollodorus describes three dog heads and serpentine features.",
+    "attributes": [
+      "Three canine heads",
+      "Serpent tail and optional snakes on back",
+      "Underworld threshold",
+      "Stone gate"
+    ],
+    "artDirection": "Powerful three-headed hound seated squarely across a stone passage, watchful rather than attacking. Serpent tail curls around the paws, with the dim path below and daylight beyond. Clear, natural canine anatomy.",
+    "caution": "Ancient accounts vary in the number of heads; choose the recognizable three-headed form without claiming universality. A guardian rather than a guide or judge.",
+    "sources": [
+      {
+        "title": "Apollodorus, Library 2.5.12: Herakles and Cerberus",
+        "url": "https://ftp.theoi.com/Text/Apollodorus2.html"
+      },
+      {
+        "title": "Metropolitan Museum of Art: Nekyia Painter krater (Herakles in Hades)",
+        "url": "https://www.metmuseum.org/art/collection/search/248093"
+      }
+    ]
+  },
+  {
+    "id": "hades",
+    "name": "Hades",
+    "tradition": "Ancient Greek religion",
+    "role": "Underworld sovereign",
+    "history": "Hades governs the realm of the dead alongside Persephone. His name denotes both a deity and, in many usages, his realm. The Greek underworld is not simply equivalent to Christian hell; Hades is its ruler, not the personification of death or universal judge.",
+    "attributes": [
+      "Throne",
+      "Mature bearded king",
+      "Scepter or staff",
+      "Helmet of invisibility (mythic attribute)",
+      "Cerberus"
+    ],
+    "artDirection": "Dignified bearded sovereign enthroned in a cavernous palace, hand on an upright staff; the helmet rests discreetly beside the throne, with the hound at its base. Architectural columns, orderly shadow, no flame-filled torture scene.",
+    "caution": "Use a scepter rather than a bident if aiming for firmly supported classical imagery; the latter is especially familiar in later reception. Do not portray a satanic figure or turn the deity into Thanatos.",
+    "sources": [
+      {
+        "title": "Metropolitan Museum of Art: Enthroned couple, Hades and Persephone",
+        "url": "https://www.metmuseum.org/art/collection/search/256252"
+      },
+      {
+        "title": "Theoi: Hades, classical texts and attributes",
+        "url": "https://www.theoi.com/Khthonios/Haides.html"
+      },
+      {
+        "title": "Apollodorus Book 1 notes, helmet of Hades",
+        "url": "https://www.theoi.com/Text/Ap1a.html"
+      }
+    ]
+  },
+  {
+    "id": "persephone",
+    "name": "Persephone",
+    "tradition": "Ancient Greek religion",
+    "role": "Queen of the underworld and returning goddess",
+    "history": "Persephone, daughter of Demeter, becomes queen of the underworld following her abduction by Hades. Her periodic return connects the worlds below and above, while funerary imagery includes her enthroned beside Hades. Pomegranate seeds are central to the return story.",
+    "attributes": [
+      "Pomegranate",
+      "Queen's throne",
+      "Chiton and mantle",
+      "Vegetal shoots and dark earth (narrative contrast)"
+    ],
+    "artDirection": "A composed enthroned queen holding a partly opened pomegranate, with a field of emerging shoots visible through an arch in the underworld palace. Split dark earth/light air composition, restrained crown or diadem.",
+    "caution": "Avoid romanticizing the abduction or implying a single universally agreed period beneath the earth. She is a sovereign and returning goddess, not a generic psychopomp.",
+    "sources": [
+      {
+        "title": "Metropolitan Museum of Art: Persephone Painter bell-krater",
+        "url": "https://www.metmuseum.org/art/collection/search/252973"
+      },
+      {
+        "title": "Metropolitan Museum of Art: enthroned Hades and Persephone",
+        "url": "https://www.metmuseum.org/art/collection/search/256252"
+      }
+    ]
+  },
+  {
+    "id": "thanatos",
+    "name": "Thanatos",
+    "tradition": "Ancient Greek mythology",
+    "role": "Personification of death",
+    "history": "Thanatos personifies death and appears with his twin Hypnos, Sleep, in the Iliadic story of carrying Sarpedon's body. Vase paintings may show them as winged figures, while later Greco-Roman funerary art uses an inverted torch to evoke extinguished life.",
+    "attributes": [
+      "Wings",
+      "Inverted or extinguished torch (later funerary convention)",
+      "Youthful or mature human figure",
+      "Simple cloak"
+    ],
+    "artDirection": "A solemn winged human figure standing beside a quietly covered bier, holding a lowered torch whose glow has ceased. Spare composition; face and wings sharply lit, no gore.",
+    "caution": "Do not present peaceful death as universal or make a medical claim. Inverted torch imagery reflects later funerary tradition; the archaic winged body-bearer is independently attested. Distinguish from Hades and the medieval Grim Reaper.",
+    "sources": [
+      {
+        "title": "Metropolitan Museum of Art: Diosphos Painter amphora, Thanatos and Hypnos",
+        "url": "https://www.metmuseum.org/art/collection/search/254883"
+      },
+      {
+        "title": "Theoi: Thanatos, classical literary and iconographic references",
+        "url": "https://www.theoi.com/Daimon/Thanatos.html"
+      }
+    ]
+  },
+  {
+    "id": "orpheus",
+    "name": "Orpheus",
+    "tradition": "Greek myth and Orphic traditions",
+    "role": "Underworld traveler and ritual-poetic mediator",
+    "history": "Orpheus, the Thracian singer associated with the lyre, descends to the underworld seeking Eurydice. His song persuades the rulers, but he loses her again when he turns back before reaching the upper world. Ancient underworld art sometimes includes Orpheus; interpretation of Orphic doctrines and their relationship to individual images requires caution.",
+    "attributes": [
+      "Lyre",
+      "Long chiton",
+      "Thracian-associated cap or dress (variant)",
+      "Underworld entrance",
+      "Distant figure of Eurydice"
+    ],
+    "artDirection": "A musician paused midway through a rocky passage, holding a lyre; behind him, a distant veiled shade stands at the edge of darkness. Restrained emotional focus on the moment before turning, with a narrow strip of daylight forward.",
+    "caution": "He is a living traveler rather than a god who routinely conducts souls. Do not treat all Orphic traditions as one fixed doctrine, or frame grief and loss as a failure of will.",
+    "sources": [
+      {
+        "title": "Ovid, Metamorphoses 10: Orpheus and Eurydice",
+        "url": "https://www.theoi.com/Text/OvidMetamorphoses10.html"
+      },
+      {
+        "title": "Callistratus, Descriptions 7: statue of Orpheus",
+        "url": "https://www.theoi.com/Text/Callistratus.html"
+      },
+      {
+        "title": "Metropolitan Museum of Art: Possible Orpheus in underworld relief",
+        "url": "https://www.metmuseum.org/art/collection/search/256253"
+      }
+    ]
+  },
+  {
+    "id": "valkyrie",
+    "name": "The Valkyrie",
+    "tradition": "Old Norse religion and literature",
+    "role": "Chooser and receiver of battle-slain",
+    "history": "Valkyries act in battle and select the slain for Odin; depictions also associate them with welcoming warriors to Valhalla. The Swedish History Museum's Öland pendant is tentatively identified as a Valkyrie bearing a horn, illustrating the role without establishing that every similar female pendant represents one.",
+    "attributes": [
+      "Drinking horn",
+      "Long embroidered dress and armlets",
+      "Spear or shield (battle aspect)",
+      "Horse (narrative association)"
+    ],
+    "artDirection": "An active, poised woman in Viking-Age dress and restrained protection, holding a horn in one hand with a spear resting beside her. Horse or a distant hall in background; a fallen warrior approaches without gore. Make this a representative figure rather than claiming identification with a named Valkyrie.",
+    "caution": "No horned helmet or fantasy bikini armor. Valkyries are multiple beings; selection of battle-slain is distinct from escorting all dead. Pendant identifications are interpretive and may represent mortal women.",
+    "sources": [
+      {
+        "title": "Swedish History Museum: Öland pendant, probable Valkyrie",
+        "url": "https://vikingar.historiska.se/object_details.php?e=&l=en&object=7341D367-2767-4FE4-8641-961DD91588DC"
+      },
+      {
+        "title": "Snorri, Gylfaginning, ch. 36 (Brodeur translation)",
+        "url": "https://seidrloom.com/texts/gylfaginning/"
+      }
+    ]
+  },
+  {
+    "id": "hel",
+    "name": "Hel",
+    "tradition": "Old Norse religion and literature",
+    "role": "Sovereign of a realm of the dead",
+    "history": "In Snorri's Gylfaginning 34, Hel is given authority in Niflheim and receives those dying of sickness and age. The text describes a stern figure whose appearance is half blue-black and half flesh-colored. She controls Baldr's possible return in chapter 49.",
+    "attributes": [
+      "Half dark, half flesh-toned appearance",
+      "Long hall and high gates",
+      "Knife and dish named in Gylfaginning (household symbols)"
+    ],
+    "artDirection": "A stern, fully clothed woman in a dim hall, with one side of her face and hands shaded dark and the other pale; massive doors and empty ceremonial table beyond. No graphic decomposition or split skeleton.",
+    "caution": "Half-corpse/half-living is one interpretive rendering of the color description, not a required literal anatomy. Her realm is not the same as Christian hell. Avoid anachronistic pop-culture costume.",
+    "sources": [
+      {
+        "title": "Snorri, Gylfaginning chapters 34 and 49 (Brodeur translation)",
+        "url": "https://seidrloom.com/texts/gylfaginning/"
+      },
+      {
+        "title": "The Troth: Hel (modern Heathen interpretation and sourced textual discussion)",
+        "url": "https://thetroth.org/resource/hel/"
+      }
+    ]
+  },
+  {
+    "id": "odin",
+    "name": "Odin",
+    "tradition": "Old Norse religion and literature",
+    "role": "Receiver of the battle-slain, seeker of wisdom",
+    "history": "Odin is a god of the dead, war, poetry, and hidden knowledge. He receives chosen warriors at Valhalla, sacrifices an eye to Mimir's well, and hangs on the world tree to gain runic wisdom. He is also a boundary-crossing wanderer.",
+    "attributes": [
+      "One eye",
+      "Gungnir spear",
+      "Hood and traveling cloak",
+      "Huginn and Muninn ravens",
+      "World tree Yggdrasil"
+    ],
+    "artDirection": "One-eyed, weathered traveler in a deep hood and cloak, leaning on a spear, two ravens nearby. A great tree and well form the restrained background. Broad-brimmed hat may substitute for hood if clearly intended as later wanderer imagery.",
+    "caution": "Do not depict Odin's self-sacrifice as instruction or a path to wisdom in real life. Avoid invented rune inscriptions, extremist appropriations, horned helmets, and modern franchise resemblance. The broad hat is later familiar iconography.",
+    "sources": [
+      {
+        "title": "Swedish History Museum: Odin, leader of the gods",
+        "url": "https://historiska.se/en/explore-history/history-hub/odin-leader-of-the-gods/"
+      },
+      {
+        "title": "Snorri, Gylfaginning (Brodeur translation)",
+        "url": "https://seidrloom.com/texts/gylfaginning/"
+      }
+    ]
+  },
+  {
+    "id": "norns",
+    "name": "The Norns",
+    "tradition": "Old Norse religion and literature",
+    "role": "Shapers of fate",
+    "history": "Völuspá names Urðr, Verðandi and Skuld, who lay down human destinies and mark wood. Gylfaginning describes their dwelling by Urðr's well beneath Yggdrasil and additional norns shaping lives. Other Eddic verses employ thread and weaving imagery.",
+    "attributes": [
+      "Three women",
+      "World tree roots",
+      "Urðr's well",
+      "Wooden tablet or notched stave",
+      "Threads of fate (poetic motif)"
+    ],
+    "artDirection": "Three individual women beneath the roots of Yggdrasil beside a circular stone well. One marks a wooden tablet, another handles thread, the third pours or draws water. Their activity connects vertically between the roots and the living-world canopy.",
+    "caution": "Do not reduce them to maiden/mother/crone or assign fixed past-present-future metaphysical roles as if uncontested. The trio is not the entire population of norns, nor are they conductors of the dead.",
+    "sources": [
+      {
+        "title": "H. R. Ellis Davidson, The Lost Beliefs of Northern Europe, Norns discussion",
+        "url": "https://is.cuni.cz/studium/predmety/index.php?did=62018&do=download&kod=ARL100252#page=127"
+      },
+      {
+        "title": "Snorri, Gylfaginning ch. 15 (Brodeur translation)",
+        "url": "https://seidrloom.com/texts/gylfaginning/"
+      }
+    ]
+  },
+  {
+    "id": "brigid",
+    "name": "Brigid",
+    "tradition": "Irish mythology and later Saint Brigid traditions",
+    "role": "Mourning, healing and renewal companion",
+    "history": "The medieval Irish glossary associates Brigit and her namesake sisters with poetry, healing, and smithcraft. Cath Maige Tuired section 125 depicts Bríg keening for her slain son Rúadán, providing a direct funerary connection. Later Christian and folk traditions honor Saint Brigid through rush crosses and protective blessings.",
+    "attributes": [
+      "Keening or mourning posture",
+      "Flame or hearth (poetry/smithcraft and later fire traditions)",
+      "Smith's hammer or anvil",
+      "Rush cross (later Saint Brigid tradition)",
+      "Mantle or spring (later devotional associations)"
+    ],
+    "artDirection": "Mourning yet strong woman in Irish-inspired wool dress and mantle, a hearth or forge at one side and a quiet spring at the other. A small woven cross may be included as an explicitly later folk layer, or omit it for a pre-Christian goddess-focused image.",
+    "caution": "Brigid is not a documented routine psychopomp. Do not assert direct identity or unchanged continuity between goddess and Christian saint. Distinguish later cross, mantle and well motifs from medieval mythological evidence; avoid conflating her with Maman Brigitte.",
+    "sources": [
+      {
+        "title": "University College Cork CELT: Cath Maige Tuired section 125, Bríg keens for Rúadán",
+        "url": "https://celt.ucc.ie/published/T300010/text127.html"
+      },
+      {
+        "title": "Balkan and Baltic Yearbook: Saint Brigid and Pagan Celtic Goddess Brigit",
+        "url": "https://www.folklore.ee/balkan_baltic_yearbook/YBBS/article/download/52/85/#page=6"
+      },
+      {
+        "title": "National Museum of Ireland: St Brigid's crosses",
+        "url": "https://source.museum.ie/en-IE/Collections-Research/Folklife-Collections/Folklife-Collections-List-%281%29/Religion-and-Calendar-Customs/St-Brigid-s-Crosses"
+      }
+    ]
+  },
+  {
+    "id": "donn",
+    "name": "Donn",
+    "tradition": "Medieval Irish literary tradition",
+    "role": "Ancestral host and gathering-point of the dead",
+    "history": "Irish medieval traditions recount Donn's death during the Milesian voyage and burial on a remote high rock, Tech Duinn (House of Donn). The Metrical Dindshenchas describes souls visiting his island before onward passage; scholarship notes the Christian reinterpretation within medieval manuscript accounts. Donn is associated with an ancestral destination rather than necessarily ferrying the deceased himself.",
+    "attributes": [
+      "Remote rocky island",
+      "Atlantic sea and storm",
+      "Ship and mast (Milesian voyage narrative)",
+      "Sepulchral stone or ancestral gathering"
+    ],
+    "artDirection": "A dignified ancestral figure at the summit of a rugged island overlooking breaking Atlantic waves, with a distant wooden ship disappearing into mist. Minimal early-Irish-inspired cloak; gathering of shades implied as faint silhouettes at the shore.",
+    "caution": "No securely established ancient portrait or standard implement survives in the sources cited. Personification and clothing are editorial interpretations. Do not confuse Tech Duinn with a uniform pre-Christian Irish afterlife or a universal hell.",
+    "sources": [
+      {
+        "title": "University College Cork CELT: Metrical Dindshenchas, Tech Duinn",
+        "url": "https://celt.ucc.ie/published/T106500D/text113.html"
+      },
+      {
+        "title": "Clare County Library: Donn literary history and afterlife associations",
+        "url": "https://www.clarelibrary.ie/eolas/coclare/literature/Donn_na_Duimhche.pdf#page=17"
+      }
+    ]
+  }
+]

@@ -1,6 +1,6 @@
 import fs from 'node:fs';import {spawnSync} from 'node:child_process';
 if(process.env.CF_PAGES==='1')spawnSync(process.execPath,['download-artwork.js'],{stdio:'inherit'});
-const parts=['minor-history.js','minor-additions.js','minor-essays.js','major-history.js','major-essays.js','major-notes.js','minor-notes.js','profiles.js','cards.js','artwork.js','alternate-artwork.js','artwork-denied.js','marseille.js','wirth.js','sola-busca.js','thoth.js','decks.js','spreads.js','engine.js','reading-synthesis.js','app.v1.js'];
+const parts=['minor-history.js','minor-additions.js','minor-essays.js','major-history.js','major-essays.js','major-notes.js','minor-notes.js','profiles.js','cards.js','artwork.js','alternate-artwork.js','artwork-denied.js','marseille.js','wirth.js','sola-busca.js','thoth.js','decks.js','spreads.js','engine.js','reading-synthesis.js','oracle-engine.js','oracle-ui.js','app.v1.js'];
 // Scope modules independently: different deck files may use the same private names.
 const code=parts.map(f=>{
   const exports=[];

@@ -1,6 +1,6 @@
 # Roadmap
 1. Obtain and verify all 78 public-domain scans (highest priority).
-2. Expand each card into original 200–350 word upright and 150–250 word reversed essays, contextual fields and citations.
+2. Expand each card into original 200\u2013350 word upright and 150\u2013250 word reversed essays, contextual fields and citations.
 3. Improve Celtic Cross overlap and mobile browser QA; richer keyboard and touch testing, settings and animation.
 4. Add position-specific authored components, relationship/dignity analysis, detailed synthesis.
 5. Journal tags, favorites, reflections, comparison, statistics, Fool's Journey, drag-and-drop spread designer and import/export validation.
@@ -16,3 +16,15 @@ All 78 cards independently rewritten and primary historical associations audited
 
 ## 0.4.0 multi-deck foundation
 Five deck modes, distinct card identities, deck-aware synthesis, journal migration and separate reading sessions. Next: live artwork verification, independent alternate deck long-form essays, comparative-card views, Grand Etteilla, Visconti–Sforza and Viéville. Thoth artwork excluded pending permission.
+
+Local oracle foundation (not pushed): independent Oracle tab and engine, four spreads, card schema, private journal and export workflows. Roster, original grayscale artwork, historical research and interpretations pending founder review.
+
+Oracle roster research pass complete locally: 42 briefs, source references, grayscale art directions and depiction cautions. Artwork and interpretations remain pending; no push.
+
+## Oracle checkpoint
+- Independent Oracle tab, spread engine, private journal and export: implemented.
+- Forty-two figures and initial research: complete; historical source refinement remains.
+- Forty-two original grayscale illustrations generated separately; final review and import into the repository remain pending.
+- Reusable front frame and Lantern back: implemented.
+- Next: review and import illustrations, write five interpretive lenses for each figure, improve synthesis, enable playable roster, and test.
+- Oracle remains intentionally locked until the complete card data is integrated.

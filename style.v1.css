@@ -2,3 +2,17 @@
 .connection{border:1px solid #554c37;border-radius:8px;padding:12px;margin:10px 0;background:#1e2520}.connection h4{margin:0 0 6px;color:#e8d4a2}.connection p{line-height:1.6}.dignity{border-left:3px solid #aa9260;padding-left:9px}.panel ul{padding-left:20px;line-height:1.6}
 
 .abstract-face{display:grid;align-content:center;text-align:center;gap:4px;padding:5px;background:#dacaa2;border:3px double #8d703c;font-size:12px;overflow-wrap:anywhere}.abstract-face small{font-size:9px;color:#53492f}.abstract-face strong{font-size:13px;line-height:1.15}.abstract-face.reversed{transform:rotate(180deg)}
+.oracle-table{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;background:linear-gradient(145deg,#222426,#0f1112);border:1px solid #737373;border-radius:12px;padding:16px;min-height:240px}.oracle-face{display:flex;flex-direction:column;align-items:center;justify-content:center;width:106px;aspect-ratio:3/5;background:#e4e3e0;color:#151515;border:2px solid #777;border-radius:8px;overflow:hidden;margin:0;gap:4px;font-family:Georgia,serif}.oracle-face img{width:100%;height:85%;object-fit:contain;filter:grayscale(1)}.oracle-face figcaption{font-size:12px;padding:2px}.oracle-face.concealed{background:repeating-linear-gradient(45deg,#222 0 5px,#292929 5px 10px);color:#d2d2d2;font-size:2rem;border-color:#888}.oracle-intro{margin-bottom:14px}.oracle-table .slot{min-height:210px}.oracle-table .slot button{max-width:100%}
+/* Oracle front: neutral frame, uncropped engraving, two-line identity plate. */
+.oracle-face.framed{container-type:inline-size;width:min(100%,180px);aspect-ratio:5/9;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:0;padding:5px;background:#222;border:1px solid #aaa;border-radius:6px;box-shadow:inset 0 0 0 2px #222,inset 0 0 0 3px #aaa;color:#222}
+.oracle-art{min-height:0;min-width:0;display:flex;align-items:center;justify-content:center;background:#171717;border:1px solid #aaa;overflow:hidden}
+.oracle-face.framed img{display:block;width:100%;height:100%;object-fit:contain;filter:grayscale(1)}
+.oracle-face.framed img[hidden]{display:none}
+.oracle-face.framed figcaption{display:flex;flex-direction:column;justify-content:center;gap:3px;min-height:22cqw;background:#efede6;border:1px solid #aaa;border-top:0;padding:5px 3px;text-align:center;overflow-wrap:anywhere}
+.oracle-name{font:600 clamp(10px,10cqw,24px)/1.15 Georgia,serif;color:#191919}
+.oracle-tradition{font:400 clamp(8px,5.8cqw,14px)/1.2 system-ui,sans-serif;color:#454545}
+.oracle-table [data-oracle-face]{width:100%;padding:0;border:0;background:none;display:flex;justify-content:center}
+aside .oracle-face.framed{width:min(100%,300px);margin:12px auto}
+/* Shared Oracle of the Threshold back; independent of the tarot deck. */
+.oracle-face.concealed{width:min(100%,180px);aspect-ratio:5/9;background:#171717 url(assets/oracle/threshold/card-back.svg) center/100% 100% no-repeat;color:transparent;border:0;border-radius:6px}
+#oracle-selection .fan button{min-width:55px;width:55px;height:auto;aspect-ratio:5/9;background:#171717 url(assets/oracle/threshold/card-back.svg) center/100% 100% no-repeat;color:transparent;border:0;padding:0}

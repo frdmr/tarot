@@ -1,0 +1,312 @@
+[
+  {
+    "id": "azrael",
+    "name": "Azrael",
+    "tradition": "Islamic angelology",
+    "role": "Angel charged with taking souls",
+    "history": "Qur’an 32:11 identifies the Angel of Death without naming him. Azrael is a name used in later tradition; the angel acts under divine command, not as an independent death god.",
+    "attributes": [
+      "threshold of light",
+      "uninscribed empty passage"
+    ],
+    "artDirection": "A quiet nonfigurative passage of light through a dark arch; no visible human or angel form.",
+    "caution": "No face, wings, scythe, invented Qur’anic script or claim the name appears in the Qur’an. This symbolic composition is editorial, not traditional iconography.",
+    "sources": [
+      {
+        "title": "Quranic Arabic Corpus, Azrael",
+        "url": "https://corpus.quran.com/concept.jsp?id=azrael"
+      },
+      {
+        "title": "Qur’an 32:11",
+        "url": "https://quran.com/32/11"
+      }
+    ]
+  },
+  {
+    "id": "xolotl",
+    "name": "Xolotl",
+    "tradition": "Mexica",
+    "role": "Canine deity associated with underworld journeys",
+    "history": "Accounts connect Xolotl with Quetzalcoatl and the journey to obtain the bones of the dead; variants differ. His association with the hairless dog and evening Venus is distinct from the individual companion animal.",
+    "attributes": [
+      "canine head",
+      "evening star",
+      "bones"
+    ],
+    "artDirection": "Dog-headed deity in codex-informed dress, beside bones and a fading star; original full-body composition.",
+    "caution": "Do not use generic pan-Indigenous headdresses, European skeleton costumes, or conflate Xolotl with the xoloitzcuintli.",
+    "sources": [
+      {
+        "title": "John M. Ingham, Human Sacrifice at Tenochtitlan",
+        "url": "https://web.as.uky.edu/history/faculty/myrup/his206/Ingham%20-%20Human%20Sacrifice.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "xoloitzcuintli",
+    "name": "The Xoloitzcuintli",
+    "tradition": "Mexican / Mesoamerican funerary tradition",
+    "role": "Animal companion and guide",
+    "history": "Hairless dogs are associated with accompaniment of the dead and crossing the underworld in Mexican traditions. This card represents the companion rather than the god Xolotl.",
+    "attributes": [
+      "hairless dog",
+      "riverbank",
+      "footprints"
+    ],
+    "artDirection": "A real hairless dog facing a river, waiting beside the shadow of a traveler; low horizon.",
+    "caution": "No invented deity attributes or claims every Mesoamerican culture shares the same belief.",
+    "sources": [
+      {
+        "title": "AKC Museum of the Dog, Xoloitzcuintle",
+        "url": "https://museumofthedog.org/xoloitzcuintle/"
+      }
+    ]
+  },
+  {
+    "id": "maid-tuonela",
+    "name": "The Maid of Tuonela",
+    "tradition": "Finnish / Karelian epic tradition",
+    "role": "Ferrier of the boundary river",
+    "history": "In the Kalevala, Runo XVI, Tuoni's daughter questions the living Väinämöinen and ferries him across the dark river into Tuonela. The scene is narrative rather than a universal funeral rite.",
+    "attributes": [
+      "ferry boat",
+      "oar",
+      "dark river",
+      "linen"
+    ],
+    "artDirection": "A young woman at the riverbank with a plain boat and oar; linen lies nearby; northern trees in mist.",
+    "caution": "Avoid making her a generic Viking shieldmaiden or importing Greek Charon imagery.",
+    "sources": [
+      {
+        "title": "Kalevala, Runo XVI, Kirby translation",
+        "url": "https://en.wikisource.org/wiki/Page:Kalevala_(Kirby_1907)_v1.djvu/193"
+      },
+      {
+        "title": "Kalevala, Rune XVI, Crawford translation",
+        "url": "https://en.wikisource.org/wiki/The_Kalevala/Rune_XVI"
+      }
+    ]
+  },
+  {
+    "id": "baron-samedi",
+    "name": "Baron Samedi",
+    "tradition": "Haitian Vodou",
+    "role": "Cemetery lwa and boundary guardian",
+    "history": "Bawon Samdi is associated with the cemetery and crossroads and honored in traditions concerning the dead. Humor and protection are integral to living Vodou, not horror tropes.",
+    "attributes": [
+      "top hat",
+      "dark glasses",
+      "cigar",
+      "cemetery cross"
+    ],
+    "artDirection": "Dignified dark-suited figure with top hat and dark glasses at a cemetery cross, subtly irreverent expression.",
+    "caution": "Do not equate him with Satan; avoid exaggerated caricature, gore or unsourced veves. Distinguish Bawon from individual Gede spirits.",
+    "sources": [
+      {
+        "title": "Smithsonian Folkways, Haitian rara liner notes",
+        "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40402.pdf#page=5"
+      },
+      {
+        "title": "Smithsonian Folkways, historical Vodou recordings notes",
+        "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW04491.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "papa-legba",
+    "name": "Papa Legba",
+    "tradition": "Haitian Vodou",
+    "role": "Gatekeeper of communication and crossroads",
+    "history": "Legba is saluted in Vodou as an intermediary opening the way between people and lwa. The Haitian representation as an older man with a cane is distinct from related crossroads figures in other traditions.",
+    "attributes": [
+      "walking stick",
+      "straw bag",
+      "simple hat",
+      "crossroads"
+    ],
+    "artDirection": "An elderly Haitian traveler with a cane and shoulder bag at a forked road; welcoming but dignified.",
+    "caution": "Not a devil or universal psychopomp; do not import Bawon imagery, use ritual veves without review, or merge with all West African and Afro-diasporic forms.",
+    "sources": [
+      {
+        "title": "University of Alabama, Spirits of Haiti",
+        "url": "https://ir.ua.edu/bitstream/handle/123456789/3450/file_1.pdf#page=27"
+      }
+    ]
+  },
+  {
+    "id": "michael",
+    "name": "Archangel Michael",
+    "tradition": "Christianity",
+    "role": "Protector and weigher of souls in Christian iconography",
+    "history": "Revelation 12 presents Michael as leader in heavenly battle. Medieval and Renaissance images associate him with weighing souls at judgment, a distinct iconographic development.",
+    "attributes": [
+      "sword",
+      "scales",
+      "wings",
+      "armor"
+    ],
+    "artDirection": "Winged armored figure holding scales and a lowered sword, standing in an open vaulted setting; balance rather than combat.",
+    "caution": "The scales are Christian iconography, not a claim that every Christian or Abrahamic tradition assigns identical duties.",
+    "sources": [
+      {
+        "title": "Uffizi, Saint Michael the Archangel",
+        "url": "https://www.uffizi.it/en/artworks/zenale-saint-michael"
+      },
+      {
+        "title": "National Gallery, Carlo Crivelli Saint Michael",
+        "url": "https://www.nationalgallery.org.uk/paintings/carlo-crivelli-saint-michael"
+      }
+    ]
+  },
+  {
+    "id": "mictlantecuhtli",
+    "name": "Mictlantecuhtli",
+    "tradition": "Mexica",
+    "role": "Lord of the underworld",
+    "history": "Mictlantecuhtli rules the realm of the dead in Mexica tradition. Skeletal death-deity imagery is documented across Mesoamerica; the Xalapa museum notes a death deity associated with the later Postclassic name.",
+    "attributes": [
+      "skeletal anatomy",
+      "skull ornaments",
+      "seated posture"
+    ],
+    "artDirection": "A solemn skeletal sovereign with culturally appropriate ornaments, seated on a low stone platform; no gore.",
+    "caution": "Do not generalize all Mesoamerican death-deity images as one god or use European reaper implements. Verify exact ornaments against a Mexica reference before production.",
+    "sources": [
+      {
+        "title": "Museo de Antropología de Xalapa, death deity catalogue",
+        "url": "https://sapp.uv.mx/catalogomax/en-US/Sala/ToPDF/134"
+      }
+    ]
+  },
+  {
+    "id": "gwyn-ap-nudd",
+    "name": "Gwyn ap Nudd",
+    "tradition": "Medieval Welsh literature and later folklore",
+    "role": "Otherworld ruler and hunter",
+    "history": "Gwyn appears in medieval Welsh literature as a lord of the Otherworld. Associations with supernatural hunting traditions vary in later folklore; modern reconstruction must not be passed off as uniform ancient belief.",
+    "attributes": [
+      "hunting spear (editorial staging)",
+      "hounds",
+      "mist"
+    ],
+    "artDirection": "A medieval Welsh hunter emerging from mist with hounds, holding a spear; no crown or assumed historical armor.",
+    "caution": "Do not state that he is universally the Wild Hunt leader; the hunt association and spear composition are qualified editorial choices.",
+    "sources": [
+      {
+        "title": "Ronald Hutton, The Wild Hunt in the Modern British Imagination",
+        "url": "https://research-information.bris.ac.uk/files/145138643/FolkloreWH.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "id": "banshee",
+    "name": "The Banshee",
+    "tradition": "Irish folklore",
+    "role": "Death-announcing figure",
+    "history": "Dúchas archival folklore records a banshee heard before a death, sometimes attached to particular families. She announces or mourns rather than causes the death.",
+    "attributes": [
+      "long hair",
+      "mourning garments",
+      "open hands"
+    ],
+    "artDirection": "A solitary woman keening beside a stone wall in night mist; face expressive but not monstrous.",
+    "caution": "No prediction of an actual death; visual conventions vary by account, and hair or garments are editorial based on broader folklore.",
+    "sources": [
+      {
+        "title": "National Folklore Collection, Death (1938)",
+        "url": "https://www.duchas.ie/en/cbe/9001682/7288735/9106736"
+      }
+    ]
+  },
+  {
+    "id": "grim-reaper",
+    "name": "The Grim Reaper",
+    "tradition": "European death personification",
+    "role": "Personification of mortality",
+    "history": "The skeletal figure carrying a scythe personifies death in European funerary art; hourglass imagery represents the passing of time. This is a cultural allegory, not a single deity.",
+    "attributes": [
+      "skeleton",
+      "scythe",
+      "hourglass",
+      "hooded mantle"
+    ],
+    "artDirection": "A calm skeletal figure with lowered scythe and hourglass in a bare field; stark monochrome silhouette.",
+    "caution": "No gore or claim that all European traditions share a literal psychopomp.",
+    "sources": [
+      {
+        "title": "HistoryLink, These are Matters of Grave Importance",
+        "url": "https://historylink.org/Content/education/downloads/These%20are%20Matters%20of%20Grave%20Importance.pdf#page=25"
+      }
+    ]
+  },
+  {
+    "id": "babalon",
+    "name": "Babalon",
+    "tradition": "Thelema",
+    "role": "Initiatory figure of surrender and transformation",
+    "history": "Crowley's writings associate Babalon with the sacred cup, the Beast and the Scarlet Woman. The oracle's threshold reading is a contemporary initiatory interpretation, not a claim of an ancient psychopomp.",
+    "attributes": [
+      "chalice",
+      "Beast",
+      "star (editorial motif)"
+    ],
+    "artDirection": "An adult sovereign woman in flowing mantle holding a chalice, accompanied by a many-headed Beast suggested in silhouette; original composition, grayscale.",
+    "caution": "Do not recreate Lady Frieda Harris's Lust or any modern copyrighted composition. Treat scarlet as a textual attribute; avoid explicit sexual depiction or graphic blood.",
+    "sources": [
+      {
+        "title": "Crowley, The Book of Thoth, Atu section: Babalon",
+        "url": "https://hermetic.net/crowley/book-of-thoth/atu"
+      },
+      {
+        "title": "Crowley, Liber LVIII",
+        "url": "https://thelema.tools/bot-books/aleister_crowley/libers/Liber.58.vel.The.Qabalah._.An.Essay.Upon.Number.pdf#page=42"
+      }
+    ]
+  },
+  {
+    "id": "maman-brigitte",
+    "name": "Maman Brigitte",
+    "tradition": "Haitian Vodou",
+    "role": "Cemetery lwa associated with funerary protection",
+    "history": "Maman Brigitte is associated with cemeteries, funerary rites and Bawon Samdi. Her living religious significance should not be reduced to a Celtic borrowing or a decorative gothic skeleton.",
+    "attributes": [
+      "cemetery cross",
+      "grave stones",
+      "candle (editorial staging)"
+    ],
+    "artDirection": "A dignified woman in plain dress at a cemetery cross, with a small candle; protective posture.",
+    "caution": "No definitive skin or hair color, veve, costume or ritual recipe without practitioner review. Do not conflate with Brigid.",
+    "sources": [
+      {
+        "title": "University of Georgia, Caribbean Autobiography and Orature",
+        "url": "https://getd.libs.uga.edu/pdfs/pfeiffer_mark_a_200812_phd.pdf#page=114"
+      },
+      {
+        "title": "Smithsonian Folkways, Haitian rara liner notes",
+        "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40402.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "id": "santa-muerte",
+    "name": "Santa Muerte",
+    "tradition": "Mexican folk devotion",
+    "role": "Personification of holy death and devotional protector",
+    "history": "Contemporary devotees venerate Santa Muerte as a sacred figure associated with protection and mortality. Her skeletal robed form, scythe and globe are documented in devotional objects.",
+    "attributes": [
+      "skeletal face",
+      "flowing mantle",
+      "scythe",
+      "globe",
+      "scales"
+    ],
+    "artDirection": "A clothed skeletal figure facing forward with scythe and globe, a small devotional candle setting, dignified rather than menacing.",
+    "caution": "Distinguish living devotional practice from the European Grim Reaper and ancient Mexica gods; no claim of direct unbroken historical continuity.",
+    "sources": [
+      {
+        "title": "Wake Forest University, Fashioning Faith: The Dress of La Santa Muerte",
+        "url": "https://fashioningfaith.wfu.edu/2001-the-dress-of-la-santa-muerte/"
+      }
+    ]
+  }
+]
