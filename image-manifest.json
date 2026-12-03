@@ -2,469 +2,547 @@
   {
     "id": "m0",
     "path": "assets/m0.jpg",
-    "query": "RWS1909 - 00 Fool.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 00 Fool.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_00_Fool.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/RWS_Tarot_00_Fool.jpg"
   },
   {
     "id": "m1",
     "path": "assets/m1.jpg",
-    "query": "RWS1909 - 01 Magician.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 01 Magician.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_01_Magician.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/RWS_Tarot_01_Magician.jpg"
   },
   {
     "id": "m2",
     "path": "assets/m2.jpg",
-    "query": "RWS1909 - 02 High Priestess.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 02 High Priestess.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_02_High_Priestess.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/RWS_Tarot_02_High_Priestess.jpg"
   },
   {
     "id": "m3",
     "path": "assets/m3.jpg",
-    "query": "RWS1909 - 03 Empress.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 03 Empress.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_03_Empress.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/RWS_Tarot_03_Empress.jpg"
   },
   {
     "id": "m4",
     "path": "assets/m4.jpg",
-    "query": "RWS1909 - 04 Emperor.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 04 Emperor.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_04_Emperor.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/RWS_Tarot_04_Emperor.jpg"
   },
   {
     "id": "m5",
     "path": "assets/m5.jpg",
-    "query": "RWS1909 - 05 Hierophant.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 05 Hierophant.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_05_Hierophant.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/RWS_Tarot_05_Hierophant.jpg"
   },
   {
     "id": "m6",
     "path": "assets/m6.jpg",
-    "query": "RWS1909 - 06 Lovers.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 06 Lovers.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_06_Lovers.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/RWS_Tarot_06_Lovers.jpg"
   },
   {
     "id": "m7",
     "path": "assets/m7.jpg",
-    "query": "RWS1909 - 07 Chariot.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 07 Chariot.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_07_Chariot.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/RWS_Tarot_07_Chariot.jpg"
   },
   {
     "id": "m8",
     "path": "assets/m8.jpg",
-    "query": "RWS1909 - 08 Strength.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 08 Strength.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_08_Strength.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/RWS_Tarot_08_Strength.jpg"
   },
   {
     "id": "m9",
     "path": "assets/m9.jpg",
-    "query": "RWS1909 - 09 Hermit.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 09 Hermit.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_09_Hermit.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/RWS_Tarot_09_Hermit.jpg"
   },
   {
     "id": "m10",
     "path": "assets/m10.jpg",
-    "query": "RWS1909 - 10 Wheel of Fortune.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 10 Wheel of Fortune.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_10_Wheel_of_Fortune.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/RWS_Tarot_10_Wheel_of_Fortune.jpg"
   },
   {
     "id": "m11",
     "path": "assets/m11.jpg",
-    "query": "RWS1909 - 11 Justice.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 11 Justice.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_11_Justice.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/RWS_Tarot_11_Justice.jpg"
   },
   {
     "id": "m12",
     "path": "assets/m12.jpg",
-    "query": "RWS1909 - 12 Hanged Man.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 12 Hanged Man.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_12_Hanged_Man.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/RWS_Tarot_12_Hanged_Man.jpg"
   },
   {
     "id": "m13",
     "path": "assets/m13.jpg",
-    "query": "RWS1909 - 13 Death.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 13 Death.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_13_Death.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/RWS_Tarot_13_Death.jpg"
   },
   {
     "id": "m14",
     "path": "assets/m14.jpg",
-    "query": "RWS1909 - 14 Temperance.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 14 Temperance.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_14_Temperance.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/RWS_Tarot_14_Temperance.jpg"
   },
   {
     "id": "m15",
     "path": "assets/m15.jpg",
-    "query": "RWS1909 - 15 Devil.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 15 Devil.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_15_Devil.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/RWS_Tarot_15_Devil.jpg"
   },
   {
     "id": "m16",
     "path": "assets/m16.jpg",
-    "query": "RWS1909 - 16 Tower.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 16 Tower.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_16_Tower.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/RWS_Tarot_16_Tower.jpg"
   },
   {
     "id": "m17",
     "path": "assets/m17.jpg",
-    "query": "RWS1909 - 17 Star.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 17 Star.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_17_Star.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/RWS_Tarot_17_Star.jpg"
   },
   {
     "id": "m18",
     "path": "assets/m18.jpg",
-    "query": "RWS1909 - 18 Moon.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 18 Moon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_18_Moon.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/RWS_Tarot_18_Moon.jpg"
   },
   {
     "id": "m19",
     "path": "assets/m19.jpg",
-    "query": "RWS1909 - 19 Sun.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 19 Sun.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_19_Sun.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/RWS_Tarot_19_Sun.jpg"
   },
   {
     "id": "m20",
     "path": "assets/m20.jpg",
-    "query": "RWS1909 - 20 Judgement.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 20 Judgement.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_20_Judgement.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/RWS_Tarot_20_Judgement.jpg"
   },
   {
     "id": "m21",
     "path": "assets/m21.jpg",
-    "query": "RWS1909 - 21 World.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "RWS Tarot 21 World.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_21_World.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/RWS_Tarot_21_World.jpg"
   },
   {
     "id": "wands0",
     "path": "assets/wands0.jpg",
-    "query": "RWS1909 Ace of Wands",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Wands01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Wands01.jpg"
   },
   {
     "id": "wands1",
     "path": "assets/wands1.jpg",
-    "query": "RWS1909 Two of Wands",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Wands02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands02.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wands02.jpg"
   },
   {
     "id": "wands2",
     "path": "assets/wands2.jpg",
-    "query": "RWS1909 Three of Wands",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Wands03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands03.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Wands03.jpg"
   },
   {
     "id": "wands3",
     "path": "assets/wands3.jpg",
-    "query": "RWS1909 Four of Wands",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Wands04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands04.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Wands04.jpg"
   },
   {
     "id": "wands4",
     "path": "assets/wands4.jpg",
-    "query": "RWS1909 Five of Wands",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Wands05.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands05.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Wands05.jpg"
   },
   {
     "id": "wands5",
     "path": "assets/wands5.jpg",
-    "query": "RWS1909 Six of Wands",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Wands06.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands06.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Wands06.jpg"
   },
   {
     "id": "wands6",
     "path": "assets/wands6.jpg",
-    "query": "RWS1909 Seven of Wands",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Wands07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands07.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Wands07.jpg"
   },
   {
     "id": "wands7",
     "path": "assets/wands7.jpg",
-    "query": "RWS1909 Eight of Wands",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Wands08.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands08.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Wands08.jpg"
   },
   {
     "id": "wands8",
     "path": "assets/wands8.jpg",
-    "query": "RWS1909 Nine of Wands",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Wands09.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands09.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Wands09.jpg"
   },
   {
     "id": "wands9",
     "path": "assets/wands9.jpg",
-    "query": "RWS1909 Ten of Wands",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Wands10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands10.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Wands10.jpg"
   },
   {
     "id": "wands10",
     "path": "assets/wands10.jpg",
-    "query": "RWS1909 Page of Wands",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Wands11.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands11.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Wands11.jpg"
   },
   {
     "id": "wands11",
     "path": "assets/wands11.jpg",
-    "query": "RWS1909 Knight of Wands",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Wands12.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands12.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Wands12.jpg"
   },
   {
     "id": "wands12",
     "path": "assets/wands12.jpg",
-    "query": "RWS1909 Queen of Wands",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Wands13.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands13.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Wands13.jpg"
   },
   {
     "id": "wands13",
     "path": "assets/wands13.jpg",
-    "query": "RWS1909 King of Wands",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Wands14.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands14.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Wands14.jpg"
   },
   {
     "id": "cups0",
     "path": "assets/cups0.jpg",
-    "query": "RWS1909 Ace of Cups",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Cups01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Cups01.jpg"
   },
   {
     "id": "cups1",
     "path": "assets/cups1.jpg",
-    "query": "RWS1909 Two of Cups",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Cups02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups02.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Cups02.jpg"
   },
   {
     "id": "cups2",
     "path": "assets/cups2.jpg",
-    "query": "RWS1909 Three of Cups",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Cups03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups03.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Cups03.jpg"
   },
   {
     "id": "cups3",
     "path": "assets/cups3.jpg",
-    "query": "RWS1909 Four of Cups",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Cups04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups04.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Cups04.jpg"
   },
   {
     "id": "cups4",
     "path": "assets/cups4.jpg",
-    "query": "RWS1909 Five of Cups",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Cups05.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups05.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Cups05.jpg"
   },
   {
     "id": "cups5",
     "path": "assets/cups5.jpg",
-    "query": "RWS1909 Six of Cups",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Cups06.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups06.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Cups06.jpg"
   },
   {
     "id": "cups6",
     "path": "assets/cups6.jpg",
-    "query": "RWS1909 Seven of Cups",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Cups07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups07.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Cups07.jpg"
   },
   {
     "id": "cups7",
     "path": "assets/cups7.jpg",
-    "query": "RWS1909 Eight of Cups",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Cups08.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups08.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Cups08.jpg"
   },
   {
     "id": "cups8",
     "path": "assets/cups8.jpg",
-    "query": "RWS1909 Nine of Cups",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Cups09.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups09.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cups09.jpg"
   },
   {
     "id": "cups9",
     "path": "assets/cups9.jpg",
-    "query": "RWS1909 Ten of Cups",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Cups10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups10.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Cups10.jpg"
   },
   {
     "id": "cups10",
     "path": "assets/cups10.jpg",
-    "query": "RWS1909 Page of Cups",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Cups11.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups11.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Cups11.jpg"
   },
   {
     "id": "cups11",
     "path": "assets/cups11.jpg",
-    "query": "RWS1909 Knight of Cups",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Cups12.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups12.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Cups12.jpg"
   },
   {
     "id": "cups12",
     "path": "assets/cups12.jpg",
-    "query": "RWS1909 Queen of Cups",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Cups13.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups13.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Cups13.jpg"
   },
   {
     "id": "cups13",
     "path": "assets/cups13.jpg",
-    "query": "RWS1909 King of Cups",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Cups14.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups14.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Cups14.jpg"
   },
   {
     "id": "swords0",
     "path": "assets/swords0.jpg",
-    "query": "RWS1909 Ace of Swords",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Swords01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Swords01.jpg"
   },
   {
     "id": "swords1",
     "path": "assets/swords1.jpg",
-    "query": "RWS1909 Two of Swords",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Swords02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords02.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Swords02.jpg"
   },
   {
     "id": "swords2",
     "path": "assets/swords2.jpg",
-    "query": "RWS1909 Three of Swords",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Swords03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords03.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Swords03.jpg"
   },
   {
     "id": "swords3",
     "path": "assets/swords3.jpg",
-    "query": "RWS1909 Four of Swords",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Swords04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords04.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Swords04.jpg"
   },
   {
     "id": "swords4",
     "path": "assets/swords4.jpg",
-    "query": "RWS1909 Five of Swords",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Swords05.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords05.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Swords05.jpg"
   },
   {
     "id": "swords5",
     "path": "assets/swords5.jpg",
-    "query": "RWS1909 Six of Swords",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Swords06.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords06.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Swords06.jpg"
   },
   {
     "id": "swords6",
     "path": "assets/swords6.jpg",
-    "query": "RWS1909 Seven of Swords",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Swords07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords07.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Swords07.jpg"
   },
   {
     "id": "swords7",
     "path": "assets/swords7.jpg",
-    "query": "RWS1909 Eight of Swords",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Swords08.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords08.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Swords08.jpg"
   },
   {
     "id": "swords8",
     "path": "assets/swords8.jpg",
-    "query": "RWS1909 Nine of Swords",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Swords09.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords09.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Swords09.jpg"
   },
   {
     "id": "swords9",
     "path": "assets/swords9.jpg",
-    "query": "RWS1909 Ten of Swords",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Swords10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords10.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Swords10.jpg"
   },
   {
     "id": "swords10",
     "path": "assets/swords10.jpg",
-    "query": "RWS1909 Page of Swords",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Swords11.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords11.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Swords11.jpg"
   },
   {
     "id": "swords11",
     "path": "assets/swords11.jpg",
-    "query": "RWS1909 Knight of Swords",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Swords12.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords12.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Swords12.jpg"
   },
   {
     "id": "swords12",
     "path": "assets/swords12.jpg",
-    "query": "RWS1909 Queen of Swords",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Swords13.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords13.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Swords13.jpg"
   },
   {
     "id": "swords13",
     "path": "assets/swords13.jpg",
-    "query": "RWS1909 King of Swords",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Swords14.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords14.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Swords14.jpg"
   },
   {
     "id": "pentacles0",
     "path": "assets/pentacles0.jpg",
-    "query": "RWS1909 Ace of Pentacles",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Pents01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Pents01.jpg"
   },
   {
     "id": "pentacles1",
     "path": "assets/pentacles1.jpg",
-    "query": "RWS1909 Two of Pentacles",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Pents02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents02.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Pents02.jpg"
   },
   {
     "id": "pentacles2",
     "path": "assets/pentacles2.jpg",
-    "query": "RWS1909 Three of Pentacles",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Pents03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents03.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Pents03.jpg"
   },
   {
     "id": "pentacles3",
     "path": "assets/pentacles3.jpg",
-    "query": "RWS1909 Four of Pentacles",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Pents04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents04.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Pents04.jpg"
   },
   {
     "id": "pentacles4",
     "path": "assets/pentacles4.jpg",
-    "query": "RWS1909 Five of Pentacles",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Pents05.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents05.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pents05.jpg"
   },
   {
     "id": "pentacles5",
     "path": "assets/pentacles5.jpg",
-    "query": "RWS1909 Six of Pentacles",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Pents06.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents06.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Pents06.jpg"
   },
   {
     "id": "pentacles6",
     "path": "assets/pentacles6.jpg",
-    "query": "RWS1909 Seven of Pentacles",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Pents07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents07.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Pents07.jpg"
   },
   {
     "id": "pentacles7",
     "path": "assets/pentacles7.jpg",
-    "query": "RWS1909 Eight of Pentacles",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Pents08.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents08.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Pents08.jpg"
   },
   {
     "id": "pentacles8",
     "path": "assets/pentacles8.jpg",
-    "query": "RWS1909 Nine of Pentacles",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Pents09.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents09.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Pents09.jpg"
   },
   {
     "id": "pentacles9",
     "path": "assets/pentacles9.jpg",
-    "query": "RWS1909 Ten of Pentacles",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Pents10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents10.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Pents10.jpg"
   },
   {
     "id": "pentacles10",
     "path": "assets/pentacles10.jpg",
-    "query": "RWS1909 Page of Pentacles",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Pents11.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents11.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Pents11.jpg"
   },
   {
     "id": "pentacles11",
     "path": "assets/pentacles11.jpg",
-    "query": "RWS1909 Knight of Pentacles",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Pents12.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents12.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Pents12.jpg"
   },
   {
     "id": "pentacles12",
     "path": "assets/pentacles12.jpg",
-    "query": "RWS1909 Queen of Pentacles",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Pents13.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents13.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Pents13.jpg"
   },
   {
     "id": "pentacles13",
     "path": "assets/pentacles13.jpg",
-    "query": "RWS1909 King of Pentacles",
-    "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)"
+    "filename": "Pents14.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents14.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Pents14.jpg"
   }
 ]
