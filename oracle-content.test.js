@@ -8,3 +8,20 @@ test('complete individualized oracle library meets overall editorial depth and s
 test('production oracle draws and reveals actual cards across all seven positions',()=>{
  const d=oracleDecks[0],s=newOracleReading(d,'descent',()=>.4);for(let i=0;i<7;i++)assert.ok(oracleDraw(s,i));assert.equal(s.remaining.length,35);assert.equal(oracleSynthesis(s,d).revealed.length,0);const hidden=d.cards.find(c=>c.id===s.placed[0].id);assert.ok(!oracleReport(s,d).includes(hidden.name));for(let i=0;i<7;i++)oracleReveal(s,i);assert.equal(oracleSynthesis(s,d).revealed.length,7);assert.match(oracleReport(s,d),new RegExp(hidden.name));
 });
+
+test('audited sources are consistent with the source dossiers and every card has unique long-form prose',()=>{
+ const dossier=JSON.parse(fs.readFileSync('oracle-research.json','utf8'));
+ const sentences=new Map();
+ for(const c of oracleCards){
+  const r=dossier.cards.find(x=>x.id===c.id);
+  assert.deepEqual(c.sources,r.sources,c.id);
+  assert.ok(c.sources.every(s=>s.title&&new URL(s.url).protocol==='https:'),c.id);
+  for(const passage of [c.core,c.history,c.iconography,...Object.values(c.meanings)]){
+   for(const sentence of passage.split(/(?<=[.!?])\s+/)){
+    const value=sentence.trim().toLowerCase(); if(words(value)<12)continue;
+    const previous=sentences.get(value);assert.ok(!previous||previous===c.id,'repeated prose: '+previous+' / '+c.id);
+    sentences.set(value,c.id);
+   }
+  }
+ }
+});

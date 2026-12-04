@@ -193,7 +193,7 @@
     "sources": [
       {
         "title": "ORACC, Ancient Mesopotamian Gods and Goddesses — Ereškigal",
-        "url": "https://oracc.museum.upenn.edu/amgg/Listofdeities/Ereshkigal/index.html"
+        "url": "https://oracc2.museum.upenn.edu/amgg/Listofdeities/Ereshkigal/index.html"
       },
       {
         "title": "University of Oxford ETCSL — Inana's descent to the nether world",
@@ -224,7 +224,7 @@
       },
       {
         "title": "ORACC, Ancient Mesopotamian Gods and Goddesses — Inana/Ištar",
-        "url": "https://oracc.museum.upenn.edu/amgg/listofdeities/inanaitar/"
+        "url": "https://oracc2.museum.upenn.edu/amgg/Listofdeities/InanaIshtar/index.html"
       }
     ]
   },
@@ -297,8 +297,8 @@
         "url": "https://www.metmuseum.org/art/collection/search/44891"
       },
       {
-        "title": "Nara National Museum — Standing Jizō Bosatsu (raigō form)",
-        "url": "https://www.narahaku.go.jp/english/collection/v-1203-0_0_1.html"
+        "title": "Nara National Museum — Standing Jizō Bosatsu, raigō form (accession 1203-0)",
+        "url": "https://www.narahaku.go.jp/english/collection/1203-0.html"
       }
     ]
   },
@@ -307,7 +307,7 @@
     "name": "Meng Po",
     "tradition": "Chinese popular religion and folklore",
     "role": "Caretaker at the threshold of rebirth",
-    "history": "Meng Po, or Old Lady Meng, belongs to Chinese underworld traditions, especially stories about the final transition toward rebirth. Her drink of forgetfulness removes the memory of a previous life before return. The association with Naihe Bridge occurs in popular accounts, but visual and literary details vary.",
+    "history": "Meng Po, or Old Lady Meng, appears in Chinese popular mythology as the figure who offers the drink of forgetfulness before rebirth. The Bond University research paper corroborates the memory-erasing drink, but the earliest textual evidence and exact bridge setting remain unverified in this audit. Accounts and visual conventions vary.",
     "attributes": [
       "Elderly woman",
       "Bowl of the forgetfulness drink",
@@ -318,12 +318,8 @@
     "caution": "The historical chronology and exact standard imagery are less securely documented than the drink itself. Do not equate all Chinese Buddhist or Daoist teachings with this popular narrative, and avoid exotic caricature.",
     "sources": [
       {
-        "title": "Bond University research paper — Collective Memory and Forgetting",
-        "url": "https://pure.bond.edu.au/ws/portalfiles/portal/28738360/Collective_Memory_and_Forgetting.pdf#page=24"
-      },
-      {
-        "title": "Popular source overview — Meng Po and the Lady of Forgetfulness (supplemental; primary-source verification pending)",
-        "url": "https://forlore.app/roots/meng-po/"
+        "title": "Cindy Minarova-Banjac, Collective Memory and Forgetting (Bond University, p. 22)",
+        "url": "https://research.bond.edu.au/files/28738360/Collective_Memory_and_Forgetting.pdf#page=24"
       }
     ]
   },
@@ -346,8 +342,8 @@
         "url": "https://ccdl.claremont.edu/digital/collection/cce/id/1001/"
       },
       {
-        "title": "The Hypostasis of the Archons, Bentley Layton translation",
-        "url": "https://gnosis.org/naghamm/hypostas.html?%24nmw_trans%24=ext"
+        "title": "The Hypostasis of the Archons, Bentley Layton translation (Norea episode)",
+        "url": "https://www.gnosis.org/naghamm/hypostas.html"
       }
     ]
   }

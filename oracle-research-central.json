@@ -47,7 +47,7 @@
     "name": "The Xoloitzcuintli",
     "tradition": "Mexican / Mesoamerican funerary tradition",
     "role": "Animal companion and guide",
-    "history": "Hairless dogs are associated with accompaniment of the dead and crossing the underworld in Mexican traditions. This card represents the companion rather than the god Xolotl.",
+    "history": "Mexican traditions associate dogs with accompaniment of the dead and crossing a river on the road to Mictlan. Modern scholarship reported by UNAM notes that a particular legend specifies a reddish dog rather than necessarily the hairless breed. This card represents the living companion, not Xolotl the deity; the association is not universal to all Mesoamerican burial practices.",
     "attributes": [
       "hairless dog",
       "riverbank",
@@ -59,6 +59,10 @@
       {
         "title": "AKC Museum of the Dog, Xoloitzcuintle",
         "url": "https://museumofthedog.org/xoloitzcuintle/"
+      },
+      {
+        "title": "UNAM Global: La antigua leyenda del xoloitzcuintle (interview with Raúl Valadez)",
+        "url": "https://unamglobal.unam.mx/global_revista/la-antigua-leyenda-del-xoloitzcuintle/"
       }
     ]
   },
@@ -109,6 +113,10 @@
       {
         "title": "Smithsonian Folkways, historical Vodou recordings notes",
         "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW04491.pdf#page=3"
+      },
+      {
+        "title": "Chazen Museum of Art — Eric Paul Hector, Baron Samedi Honored in a Voudou Ceremony",
+        "url": "https://chazen.wisc.edu/collection/22072/baron-samedi-honored-in-a-voudou-ceremony/?cp=4&onview=true"
       }
     ]
   },
@@ -128,8 +136,12 @@
     "caution": "Not a devil or universal psychopomp; do not import Bawon imagery, use ritual veves without review, or merge with all West African and Afro-diasporic forms.",
     "sources": [
       {
-        "title": "University of Alabama, Spirits of Haiti",
-        "url": "https://ir.ua.edu/bitstream/handle/123456789/3450/file_1.pdf#page=27"
+        "title": "Smithsonian National Museum of Natural History — Legba Staff, Baton Legba",
+        "url": "https://www.si.edu/object/legba-staff-baton-legba%3Anmnhanthropology_8417957"
+      },
+      {
+        "title": "Smithsonian Folkways — historical Haitian Vodou recordings, commentary on Legba",
+        "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW04491.pdf#page=2"
       }
     ]
   },
@@ -155,6 +167,10 @@
       {
         "title": "National Gallery, Carlo Crivelli Saint Michael",
         "url": "https://www.nationalgallery.org.uk/paintings/carlo-crivelli-saint-michael"
+      },
+      {
+        "title": "Revelation 12:7–9 (USCCB Bible)",
+        "url": "https://bible.usccb.org/bible/revelation/12"
       }
     ]
   },
@@ -175,6 +191,10 @@
       {
         "title": "Museo de Antropología de Xalapa, death deity catalogue",
         "url": "https://sapp.uv.mx/catalogomax/en-US/Sala/ToPDF/134"
+      },
+      {
+        "title": "INAH — Mictlantecuhtli, el señor de los muertos (Mexica context)",
+        "url": "https://www.inah.gob.mx/foto-del-dia/mictlantecuhtli-el-senor-de-los-muertos"
       }
     ]
   },
@@ -183,7 +203,7 @@
     "name": "Gwyn ap Nudd",
     "tradition": "Medieval Welsh literature and later folklore",
     "role": "Otherworld ruler and hunter",
-    "history": "Gwyn appears in medieval Welsh literature as a lord of the Otherworld. Associations with supernatural hunting traditions vary in later folklore; modern reconstruction must not be passed off as uniform ancient belief.",
+    "history": "Gwyn appears in medieval Welsh literature in connection with Annwn and supernatural hunting. The Black Book of Carmarthen dialogue with Gwyddno Garanhir associates him with fallen warriors, the grave and his dog Dormarch; Culhwch and Olwen connects him with the hunt of the boar Twrch Trwyth. Later associations with the Hounds of Annwn vary and should not be treated as uniform ancient belief.",
     "attributes": [
       "hunting spear (editorial staging)",
       "hounds",
@@ -195,6 +215,14 @@
       {
         "title": "Ronald Hutton, The Wild Hunt in the Modern British Imagination",
         "url": "https://research-information.bris.ac.uk/files/145138643/FolkloreWH.pdf#page=8"
+      },
+      {
+        "title": "National Library of Wales — A Welsh Classical Dictionary, Gwyn ap Nudd entry",
+        "url": "https://www.llyfrgell.cymru/fileadmin/docs_gwefan/new_structure/discover/digital_exhibitions/printed_material/welsh_classical_dictionary/06_G.pdf#page=97"
+      },
+      {
+        "title": "Cardiff University repository — Gwyn ap Nudd and Culhwch ac Olwen, dissertation discussion",
+        "url": "https://orca.cardiff.ac.uk/id/eprint/55478/3/U516593%20%281%29.pdf#page=38"
       }
     ]
   },
@@ -254,12 +282,12 @@
     "caution": "Do not recreate Lady Frieda Harris's Lust or any modern copyrighted composition. Treat scarlet as a textual attribute; avoid explicit sexual depiction or graphic blood.",
     "sources": [
       {
-        "title": "Crowley, The Book of Thoth, Atu section: Babalon",
-        "url": "https://hermetic.net/crowley/book-of-thoth/atu"
+        "title": "Aleister Crowley, Liber 418, The Vision and the Voice — Twelfth Aethyr (LOE)",
+        "url": "https://sacred-texts.com/oto/418/aetyr12.htm"
       },
       {
-        "title": "Crowley, Liber LVIII",
-        "url": "https://thelema.tools/bot-books/aleister_crowley/libers/Liber.58.vel.The.Qabalah._.An.Essay.Upon.Number.pdf#page=42"
+        "title": "Aleister Crowley, Liber LVIII — entry 156; see also page 39 on the Cup",
+        "url": "https://thelema.tools/bot-books/aleister_crowley/libers/Liber.58.vel.The.Qabalah._.An.Essay.Upon.Number.pdf#page=30"
       }
     ]
   },
@@ -278,12 +306,12 @@
     "caution": "No definitive skin or hair color, veve, costume or ritual recipe without practitioner review. Do not conflate with Brigid.",
     "sources": [
       {
-        "title": "University of Georgia, Caribbean Autobiography and Orature",
-        "url": "https://getd.libs.uga.edu/pdfs/pfeiffer_mark_a_200812_phd.pdf#page=114"
+        "title": "A Transatlantic History of Haitian Vodou — The Gede Rite in Haiti (University Press of Mississippi, chapter abstract)",
+        "url": "https://doi.org/10.14325/mississippi/9781496835604.003.0005"
       },
       {
-        "title": "Smithsonian Folkways, Haitian rara liner notes",
-        "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40402.pdf#page=5"
+        "title": "Caribbean Autobiography and Orature — Mark A. Pfeiffer, dissertation (discussion of Maman Brigitte)",
+        "url": "https://getd.libs.uga.edu/pdfs/pfeiffer_mark_a_200812_phd.pdf#page=114"
       }
     ]
   },

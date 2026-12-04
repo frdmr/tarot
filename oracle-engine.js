@@ -1,3 +1,4 @@
+import {synthesizeOracle} from './oracle-synthesis.js';
 import {oracleCards} from './oracle-content.js';
 export const oracleSpreads=[
 {id:'lantern',name:'The Lantern',positions:[['Guide','guide']],description:'A single teaching to contemplate.'},
@@ -15,6 +16,24 @@ export function oracleDraw(state,pos,index=0){const spread=oracleSpreads.find(s=
 export function oracleReveal(state,pos){if(!state.placed[pos])return false;state.placed[pos].revealed=true;return true}
 export function oracleCut(state,n){if(!Number.isInteger(n)||n<0||n>state.remaining.length)return false;state.remaining.push(...state.remaining.splice(0,n));return true}
 export function oracleInterpret(card,role){return card?.meanings?.[role]||null}
-export function oracleSynthesis(state,deck){const sp=oracleSpreads.find(s=>s.id===state.spreadId);const byId=new Map(deck.cards.map(c=>[c.id,c]));const revealed=Object.entries(state.placed).filter(([,x])=>x.revealed).sort((a,b)=>Number(a[0])-Number(b[0])).map(([p,x])=>({position:Number(p),label:sp.positions[p][0],role:sp.positions[p][1],card:byId.get(x.id)})).filter(x=>x.card);const counts={};for(const x of revealed)counts[x.card.role]=(counts[x.card.role]||0)+1;return {revealed,counts,connections:revealed.slice(1).map((b,i)=>{const a=revealed[i];return {from:a.position,to:b.position,text:a.label+' ('+a.card.name+') and '+b.label+' ('+b.card.name+'): consider how these two teachings inform one another, without equating their traditions.'}})}}
+export function oracleSynthesis(state,deck){
+ const sp=oracleSpreads.find(s=>s.id===state.spreadId);if(!sp)throw Error('Unknown oracle spread');
+ const byId=new Map(deck.cards.map(c=>[c.id,c]));
+ const revealed=Object.entries(state.placed).filter(([p,x])=>x.revealed&&sp.positions[Number(p)]&&byId.has(x.id)).sort((a,b)=>Number(a[0])-Number(b[0])).map(([p,x])=>({position:Number(p),label:sp.positions[p][0],role:sp.positions[p][1],card:byId.get(x.id)}));
+ const counts={};for(const x of revealed)counts[x.card.role]=(counts[x.card.role]||0)+1;
+ return {revealed,counts,...synthesizeOracle(revealed,sp)};
+}
 export function validateOracleReading(s,deck){if(!s||s.system!=='oracle'||s.deckId!==deck.id||!Array.isArray(s.remaining)||!s.placed||Array.isArray(s.placed))return false;const sp=oracleSpreads.find(x=>x.id===s.spreadId);if(!sp)return false;const known=new Set(deck.cards.map(c=>c.id)),ids=[...s.remaining];for(const [p,x] of Object.entries(s.placed)){if(!/^\d+$/.test(p)||Number(p)>=sp.positions.length||!x||typeof x.revealed!=='boolean')return false;ids.push(x.id)}return ids.length===known.size&&new Set(ids).size===ids.length&&ids.every(x=>known.has(x))}
-export function oracleReport(s,deck){const r=oracleSynthesis(s,deck);return '# '+(s.title||deck.name)+'\nDeck: '+deck.name+'\n'+s.question+'\n\n'+r.revealed.map(x=>'## '+x.label+' — '+x.card.name+'\n'+oracleInterpret(x.card,x.role)).join('\n\n')+'\n\n## Connections\n'+r.connections.map(x=>x.text).join('\n')+'\n\nNotes: '+s.notes}
+export function oracleReport(s,deck){
+ const r=oracleSynthesis(s,deck);
+ const section=(name,lines)=>lines.length?'\n\n## '+name+'\n'+lines.join('\n\n'):'';
+ return '# '+(s.title||deck.name)+'\nDeck: '+deck.name+'\n'+s.question+'\n\n'+r.revealed.map(x=>'## '+x.label+' — '+x.card.name+'\n'+oracleInterpret(x.card,x.role)).join('\n\n')
+ +section(r.heading,r.narrative.map(x=>x.label+' — '+x.text))
+ +section('Connections',r.connections.map(x=>'**'+x.title+' — '+x.type+'**'+(x.gap?' (unrevealed positions between)':'')+'\n'+x.text))
+ +section('Recurring themes',r.patterns.map(x=>x.title+' ('+x.count+') — '+x.text))
+ +section('Family emphasis',r.familyPatterns.map(x=>x.title+' ('+x.count+') — '+x.cards.join(', ')+'. '+x.text))
+ +section('Integrated reflection',r.conclusion?[r.conclusion]:[])
+ +section('Reflective questions',r.prompts.map(x=>'- '+x))
+ +section('Contemplative exercise',r.exercise?[r.exercise]:[])
+ +'\n\nNotes: '+s.notes;
+}

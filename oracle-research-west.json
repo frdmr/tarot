@@ -19,8 +19,8 @@
         "url": "https://www.metmuseum.org/art/collection/search/251043"
       },
       {
-        "title": "Theoi: Hermes, with classical citations including Odyssey 24",
-        "url": "https://www.theoi.com/Olympios/Hermes.html"
+        "title": "Homer, Odyssey 24.1–14 (Bryant translation, Perseus Digital Library)",
+        "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg002.bryant1873-eng2/book:24/"
       }
     ]
   },
@@ -45,8 +45,12 @@
         "url": "https://www.metmuseum.org/art/collection/search/251043"
       },
       {
-        "title": "Theoi: Charon, classical passages on ferry and fare",
-        "url": "https://www.theoi.com/Khthonios/Kharon.html"
+        "title": "Metropolitan Museum of Art: Silver obol and the tradition of Charon’s fare",
+        "url": "https://www.metmuseum.org/art/collection/search/848362"
+      },
+      {
+        "title": "Virgil, Aeneid VI, Charon's ferry and the unburied dead",
+        "url": "https://www.gutenberg.org/files/18466/18466-h/18466-h.htm"
       }
     ]
   },
@@ -121,8 +125,8 @@
         "url": "https://www.metmuseum.org/art/collection/search/256252"
       },
       {
-        "title": "Theoi: Hades, classical texts and attributes",
-        "url": "https://www.theoi.com/Khthonios/Haides.html"
+        "title": "Homeric Hymn to Demeter (Harvard Center for Hellenic Studies)",
+        "url": "https://www-current.chs.harvard.edu/primary-source/homeric-hymn-to-demeter-sb/"
       },
       {
         "title": "Apollodorus Book 1 notes, helmet of Hades",
@@ -152,6 +156,10 @@
       {
         "title": "Metropolitan Museum of Art: enthroned Hades and Persephone",
         "url": "https://www.metmuseum.org/art/collection/search/256252"
+      },
+      {
+        "title": "Homeric Hymn to Demeter (Harvard Center for Hellenic Studies)",
+        "url": "https://www-current.chs.harvard.edu/primary-source/homeric-hymn-to-demeter-sb/"
       }
     ]
   },
@@ -160,7 +168,7 @@
     "name": "Thanatos",
     "tradition": "Ancient Greek mythology",
     "role": "Personification of death",
-    "history": "Thanatos personifies death and appears with his twin Hypnos, Sleep, in the Iliadic story of carrying Sarpedon's body. Vase paintings may show them as winged figures, while later Greco-Roman funerary art uses an inverted torch to evoke extinguished life.",
+    "history": "Thanatos personifies death. In Iliad XVI Zeus instructs Apollo to prepare Sarpedon's body and entrust it to Sleep and Death for transport to Lycia. Vase paintings depict the pair as winged figures; the inverted torch is a separate, later funerary motif rather than an implement specified by Homer.",
     "attributes": [
       "Wings",
       "Inverted or extinguished torch (later funerary convention)",
@@ -175,8 +183,12 @@
         "url": "https://www.metmuseum.org/art/collection/search/254883"
       },
       {
-        "title": "Theoi: Thanatos, classical literary and iconographic references",
-        "url": "https://www.theoi.com/Daimon/Thanatos.html"
+        "title": "Homer, Iliad XVI (Bryant translation, Perseus Digital Library)",
+        "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg001.bryant1870-eng2/book:16/"
+      },
+      {
+        "title": "Städel Museum — Design for a funerary monument with two winged genii (inverted torch iconographic classification)",
+        "url": "https://sammlung.staedelmuseum.de/en/work/design-for-a-funerary-monument-with-two-winged-genii"
       }
     ]
   },
@@ -197,8 +209,8 @@
     "caution": "He is a living traveler rather than a god who routinely conducts souls. Do not treat all Orphic traditions as one fixed doctrine, or frame grief and loss as a failure of will.",
     "sources": [
       {
-        "title": "Ovid, Metamorphoses 10: Orpheus and Eurydice",
-        "url": "https://www.theoi.com/Text/OvidMetamorphoses10.html"
+        "title": "Ovid, Metamorphoses Book X.1–85 (A. S. Kline translation)",
+        "url": "https://www.poetryintranslation.com/PITBR/Latin/Metamorph10.php"
       },
       {
         "title": "Callistratus, Descriptions 7: statue of Orpheus",
@@ -338,6 +350,10 @@
       {
         "title": "National Museum of Ireland: St Brigid's crosses",
         "url": "https://source.museum.ie/en-IE/Collections-Research/Folklife-Collections/Folklife-Collections-List-%281%29/Religion-and-Calendar-Customs/St-Brigid-s-Crosses"
+      },
+      {
+        "title": "Cormac’s Glossary, Brigit entry (English translation quoted in The Literature of the Highlanders)",
+        "url": "https://www.gutenberg.org/cache/epub/74510/pg74510-images.html"
       }
     ]
   },
@@ -346,7 +362,7 @@
     "name": "Donn",
     "tradition": "Medieval Irish literary tradition",
     "role": "Ancestral host and gathering-point of the dead",
-    "history": "Irish medieval traditions recount Donn's death during the Milesian voyage and burial on a remote high rock, Tech Duinn (House of Donn). The Metrical Dindshenchas describes souls visiting his island before onward passage; scholarship notes the Christian reinterpretation within medieval manuscript accounts. Donn is associated with an ancestral destination rather than necessarily ferrying the deceased himself.",
+    "history": "Irish medieval traditions locate Donn's death during the Milesian voyage and his burial on a high rock, Tech Duinn (House of Donn). The Metrical Dindshenchas describes only the souls of sinners visiting the place before hell, while righteous penitents see it from afar. This explicitly Christian framing cautions against treating the episode as a universal pre-Christian map of the afterlife. Donn is an ancestral destination figure, not necessarily a ferryman.",
     "attributes": [
       "Remote rocky island",
       "Atlantic sea and storm",

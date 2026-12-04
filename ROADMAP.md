@@ -34,3 +34,12 @@ Artwork integration checkpoint: all 42 original illustrations retrieved and opti
 ## Oracle interpretations — playable roster
 All 42 cards now have individualized historical context, artwork symbolism, core teachings, five role-specific lenses (210 total), reflective questions, keywords and linked existing research sources. The compiled library contains 38,065 words (847–992 per card, excluding keywords and source URLs). Gallery cards open their full reference profiles; revealed cards display the role-specific passage and full profile. Tests cover card count, unique content, artwork, draw/reveal privacy and browser flows on mobile and desktop.
 Remaining: independent historical source and artwork iconography audit; fuller relationship-aware synthesis beyond the current generic connections; further editorial and accessibility review. Historical elaborations use the existing source dossiers, not a fresh source-by-source audit.
+
+## Phase 1 — Oracle refinement (2026-12-04)
+- [x] Relationship-aware synthesis: 42 individually assigned motif pairs, 15 authored cross-card relationships, 15 inter-family pairings, shared/contrasting theme logic; 861 possible unordered pairs exercised in tests.
+- [x] Spread progression and structural links, recurring themes, family emphasis, integrated conclusion, reflective prompts and practical contemplative exercise; all also in Markdown reports. Partial readings remain explicitly provisional.
+- [x] Historical audit of all 42, 70 original unique reference URLs attempted; 90 resulting card-level citations. See ORACLE_HISTORICAL_AUDIT.md for direct evidence, inaccessible sources and unresolved claims.
+- [x] Original artwork audit of all 42 and 18 artwork-facing profile corrections; see ORACLE_ICONOGRAPHY_AUDIT.md. Images retained, with optional art refinements and specialist verification documented.
+- [x] Editorial consistency check: no exact duplicated sentences of 12 or more words across different profiles; all 42 exceed 775 words after audit. Sources aligned between runtime and consolidated dossier.
+- [ ] Follow-up research as needed: source-language and inaccessible reference checks, fine-detail anatomy and optional targeted redraws; neither audit claims exhaustive scholarly or anatomical certification.
+- Next main product phase: alternate tarot deck interpretation depth, comparative card explorer, and expanded tarot pair relationships.
