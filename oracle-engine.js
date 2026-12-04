@@ -1,3 +1,4 @@
+import {oracleCards} from './oracle-content.js';
 export const oracleSpreads=[
 {id:'lantern',name:'The Lantern',positions:[['Guide','guide']],description:'A single teaching to contemplate.'},
 {id:'threshold',name:'The Threshold',positions:[['What is ending','threshold'],['What guides me','guide'],['What lies beyond','teaching']],description:'Explore a transition without treating it as a prediction.'},
@@ -5,8 +6,8 @@ export const oracleSpreads=[
 {id:'descent',name:'Descent and Return',positions:[['Calling','threshold'],['Descent','shadow'],['Guardian','guide'],['Depth','teaching'],['Offering','offering'],['Return','guide'],['Integration','teaching']],description:'A symbolic journey through change and integration.'}
 ];
 export const oracleRoles=['guide','threshold','shadow','offering','teaching'];
-// Intentionally empty until the founder approves the figures. No placeholder cards are published.
-export const oracleDecks=[{id:'threshold',name:'Oracle of the Threshold',subtitle:'Guides between worlds',status:'Roster pending',cards:[]}];
+// Complete roster with original position-aware interpretations.
+export const oracleDecks=[{id:'threshold',name:'Oracle of the Threshold',subtitle:'Guides between worlds',status:'Playable',cards:oracleCards}];
 export function validateOracleDeck(deck){if(!deck||typeof deck.id!=='string'||!Array.isArray(deck.cards))throw Error('Invalid oracle deck');const ids=new Set();for(const c of deck.cards){if(!c.id||ids.has(c.id)||!c.name||!c.tradition||!c.role||!c.history||!c.artwork||!c.artwork.alt||!c.artwork.path||!c.implements||!Array.isArray(c.implements)||!c.meanings||oracleRoles.some(k=>typeof c.meanings[k]!=='string'||!c.meanings[k].trim()))throw Error('Incomplete or duplicate oracle card: '+c.id);ids.add(c.id)}return deck}
 export function oracleShuffle(items,random=()=> {const b=new Uint32Array(1);crypto.getRandomValues(b);return b[0]/4294967296}){const a=items.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));if(j<0||j>i)throw Error('Invalid random source');[a[i],a[j]]=[a[j],a[i]]}return a}
 export function newOracleReading(deck,spreadId='threshold',random){validateOracleDeck(deck);const spread=oracleSpreads.find(s=>s.id===spreadId);if(!spread)throw Error('Unknown oracle spread');return {version:1,system:'oracle',deckId:deck.id,spreadId,remaining:oracleShuffle(deck.cards.map(c=>c.id),random),placed:{},title:'',question:'',notes:'',immediate:false}}

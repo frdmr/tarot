@@ -30,3 +30,7 @@ Oracle roster research pass complete locally: 42 briefs, source references, gray
 - Oracle remains intentionally locked until the complete card data is integrated.
 
 Artwork integration checkpoint: all 42 original illustrations retrieved and optimized at up to 720 x 1200 in WebP; gallery available independently of readings. Full historical/iconographic review and five interpretive lenses remain.
+
+## Oracle interpretations — playable roster
+All 42 cards now have individualized historical context, artwork symbolism, core teachings, five role-specific lenses (210 total), reflective questions, keywords and linked existing research sources. The compiled library contains 38,065 words (847–992 per card, excluding keywords and source URLs). Gallery cards open their full reference profiles; revealed cards display the role-specific passage and full profile. Tests cover card count, unique content, artwork, draw/reveal privacy and browser flows on mobile and desktop.
+Remaining: independent historical source and artwork iconography audit; fuller relationship-aware synthesis beyond the current generic connections; further editorial and accessibility review. Historical elaborations use the existing source dossiers, not a fresh source-by-source audit.
