@@ -1,0 +1,254 @@
+[
+  {
+    "id": "anubis",
+    "sourceName": "Anubis and the Ma'at balance.png",
+    "sourceBytes": 4342223,
+    "assetPath": "assets/oracle/threshold/anubis.webp"
+  },
+  {
+    "id": "hermes",
+    "sourceName": "Hermes at the River Crossing.png",
+    "sourceBytes": 4741855,
+    "assetPath": "assets/oracle/threshold/hermes.webp"
+  },
+  {
+    "id": "azrael",
+    "sourceName": "Silent threshold of light.png",
+    "sourceBytes": 3854043,
+    "assetPath": "assets/oracle/threshold/azrael.webp"
+  },
+  {
+    "id": "xolotl",
+    "sourceName": "Grayscale Xolotl with staff and bones.png",
+    "sourceBytes": 3407847,
+    "assetPath": "assets/oracle/threshold/xolotl.webp"
+  },
+  {
+    "id": "jizo",
+    "sourceName": "Jizō of the Winding Path.png",
+    "sourceBytes": 4741855,
+    "assetPath": "assets/oracle/threshold/jizo.webp"
+  },
+  {
+    "id": "brigid",
+    "sourceName": "Brigid of the Hearth, Anvil, and Spring.png",
+    "sourceBytes": 4351154,
+    "assetPath": "assets/oracle/threshold/brigid.webp"
+  },
+  {
+    "id": "eleleth",
+    "sourceName": "Radiant Presence at the Threshold.png",
+    "sourceBytes": 4128644,
+    "assetPath": "assets/oracle/threshold/eleleth.webp"
+  },
+  {
+    "id": "charon",
+    "sourceName": "Charon’s Quiet Crossing.png",
+    "sourceBytes": 4385502,
+    "assetPath": "assets/oracle/threshold/charon.webp"
+  },
+  {
+    "id": "urshanabi",
+    "sourceName": "Urshanabi Crossing the Still Waters.png",
+    "sourceBytes": 4414574,
+    "assetPath": "assets/oracle/threshold/urshanabi.webp"
+  },
+  {
+    "id": "valkyrie",
+    "sourceName": "Valkyrie with Spear and Drinking Horn.png",
+    "sourceBytes": 4740082,
+    "assetPath": "assets/oracle/threshold/valkyrie.webp"
+  },
+  {
+    "id": "donn",
+    "sourceName": "Donn Above the Atlantic Mist.png",
+    "sourceBytes": 4370493,
+    "assetPath": "assets/oracle/threshold/donn.webp"
+  },
+  {
+    "id": "maid-tuonela",
+    "sourceName": "Maid of Tuonela by the River.png",
+    "sourceBytes": 4334570,
+    "assetPath": "assets/oracle/threshold/maid-tuonela.webp"
+  },
+  {
+    "id": "xoloitzcuintli",
+    "sourceName": "Xoloitzcuintli by the Dark River.png",
+    "sourceBytes": 4450794,
+    "assetPath": "assets/oracle/threshold/xoloitzcuintli.webp"
+  },
+  {
+    "id": "orpheus",
+    "sourceName": "Orpheus and the Veiled Eurydice.png",
+    "sourceBytes": 4347192,
+    "assetPath": "assets/oracle/threshold/orpheus.webp"
+  },
+  {
+    "id": "wepwawet",
+    "sourceName": "Wepwawet at the Temple Gate.png",
+    "sourceBytes": 4741855,
+    "assetPath": "assets/oracle/threshold/wepwawet.webp"
+  },
+  {
+    "id": "hecate",
+    "sourceName": "Hecate at the Three Crossroads.png",
+    "sourceBytes": 4575153,
+    "assetPath": "assets/oracle/threshold/hecate.webp"
+  },
+  {
+    "id": "cerberus",
+    "sourceName": "Cerberus at the Underworld Gate.png",
+    "sourceBytes": 4330626,
+    "assetPath": "assets/oracle/threshold/cerberus.webp"
+  },
+  {
+    "id": "baron-samedi",
+    "sourceName": "Baron Samedi at the Cemetery Gate.png",
+    "sourceBytes": 3992334,
+    "assetPath": "assets/oracle/threshold/baron-samedi.webp"
+  },
+  {
+    "id": "papa-legba",
+    "sourceName": "Traveler at the Crossroads.png",
+    "sourceBytes": 4740082,
+    "assetPath": "assets/oracle/threshold/papa-legba.webp"
+  },
+  {
+    "id": "babalon",
+    "sourceName": "Babalon and the Lion-Headed Serpent.png",
+    "sourceBytes": 4226247,
+    "assetPath": "assets/oracle/threshold/babalon.webp"
+  },
+  {
+    "id": "maman-brigitte",
+    "sourceName": "Maman Brigitte at the cemetery gate.png",
+    "sourceBytes": 4548045,
+    "assetPath": "assets/oracle/threshold/maman-brigitte.webp"
+  },
+  {
+    "id": "osiris",
+    "sourceName": "Osiris on the Throne.png",
+    "sourceBytes": 4741855,
+    "assetPath": "assets/oracle/threshold/osiris.webp"
+  },
+  {
+    "id": "maat",
+    "sourceName": "Ma’at with Feather and Scales.png",
+    "sourceBytes": 4740082,
+    "assetPath": "assets/oracle/threshold/maat.webp"
+  },
+  {
+    "id": "thoth",
+    "sourceName": "The Moonlit Ibis Scribe.png",
+    "sourceBytes": 4741855,
+    "assetPath": "assets/oracle/threshold/thoth.webp"
+  },
+  {
+    "id": "yama",
+    "sourceName": "Yama on a Water Buffalo.png",
+    "sourceBytes": 4740082,
+    "assetPath": "assets/oracle/threshold/yama.webp"
+  },
+  {
+    "id": "michael",
+    "sourceName": "Archangel Michael with Sword and Scales.png",
+    "sourceBytes": 4740082,
+    "assetPath": "assets/oracle/threshold/michael.webp"
+  },
+  {
+    "id": "enma",
+    "sourceName": "Enma, Judge of the Dead.png",
+    "sourceBytes": 4519959,
+    "assetPath": "assets/oracle/threshold/enma.webp"
+  },
+  {
+    "id": "norns",
+    "sourceName": "Three Norns Beneath Yggdrasil.png",
+    "sourceBytes": 4447495,
+    "assetPath": "assets/oracle/threshold/norns.webp"
+  },
+  {
+    "id": "hades",
+    "sourceName": "Hades, King of the Underworld.png",
+    "sourceBytes": 4742449,
+    "assetPath": "assets/oracle/threshold/hades.webp"
+  },
+  {
+    "id": "persephone",
+    "sourceName": "Persephone Between Meadow and Underworld.png",
+    "sourceBytes": 4652582,
+    "assetPath": "assets/oracle/threshold/persephone.webp"
+  },
+  {
+    "id": "hel",
+    "sourceName": "Hel, Queen of the Divided Realm.png",
+    "sourceBytes": 4742449,
+    "assetPath": "assets/oracle/threshold/hel.webp"
+  },
+  {
+    "id": "ereshkigal",
+    "sourceName": "Ereshkigal Beneath the Seven Gates.png",
+    "sourceBytes": 4742449,
+    "assetPath": "assets/oracle/threshold/ereshkigal.webp"
+  },
+  {
+    "id": "mictlantecuhtli",
+    "sourceName": "Mictlantecuhtli, Lord of Mictlan.png",
+    "sourceBytes": 4742449,
+    "assetPath": "assets/oracle/threshold/mictlantecuhtli.webp"
+  },
+  {
+    "id": "gwyn-ap-nudd",
+    "sourceName": "Gwyn ap Nudd through mist.png",
+    "sourceBytes": 4653886,
+    "assetPath": "assets/oracle/threshold/gwyn-ap-nudd.webp"
+  },
+  {
+    "id": "odin",
+    "sourceName": "One-Eyed Odin, Ravens, and the World Tree.png",
+    "sourceBytes": 4742449,
+    "assetPath": "assets/oracle/threshold/odin.webp"
+  },
+  {
+    "id": "thanatos",
+    "sourceName": "Winged Thanatos with an extinguished torch.png",
+    "sourceBytes": 4309101,
+    "assetPath": "assets/oracle/threshold/thanatos.webp"
+  },
+  {
+    "id": "inanna",
+    "sourceName": "Inanna Descends the First Dark Gate.png",
+    "sourceBytes": 4589487,
+    "assetPath": "assets/oracle/threshold/inanna.webp"
+  },
+  {
+    "id": "nephthys",
+    "sourceName": "Nephthys in a Torchlit Egyptian Tomb.png",
+    "sourceBytes": 4147565,
+    "assetPath": "assets/oracle/threshold/nephthys.webp"
+  },
+  {
+    "id": "meng-po",
+    "sourceName": "Meng Po at the Misty Footbridge.png",
+    "sourceBytes": 4694183,
+    "assetPath": "assets/oracle/threshold/meng-po.webp"
+  },
+  {
+    "id": "banshee",
+    "sourceName": "Keening Banshee in Night Mist.png",
+    "sourceBytes": 4691985,
+    "assetPath": "assets/oracle/threshold/banshee.webp"
+  },
+  {
+    "id": "grim-reaper",
+    "sourceName": "Hooded Reaper with an Hourglass.png",
+    "sourceBytes": 4361327,
+    "assetPath": "assets/oracle/threshold/grim-reaper.webp"
+  },
+  {
+    "id": "santa-muerte",
+    "sourceName": "Copperplate Santa Muerte devotional icon.png",
+    "sourceBytes": 4741855,
+    "assetPath": "assets/oracle/threshold/santa-muerte.webp"
+  }
+]

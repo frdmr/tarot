@@ -28,3 +28,5 @@ Oracle roster research pass complete locally: 42 briefs, source references, gray
 - Reusable front frame and Lantern back: implemented.
 - Next: review and import illustrations, write five interpretive lenses for each figure, improve synthesis, enable playable roster, and test.
 - Oracle remains intentionally locked until the complete card data is integrated.
+
+Artwork integration checkpoint: all 42 original illustrations retrieved and optimized at up to 720 x 1200 in WebP; gallery available independently of readings. Full historical/iconographic review and five interpretive lenses remain.

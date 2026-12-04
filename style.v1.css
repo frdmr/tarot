@@ -16,3 +16,4 @@ aside .oracle-face.framed{width:min(100%,300px);margin:12px auto}
 /* Shared Oracle of the Threshold back; independent of the tarot deck. */
 .oracle-face.concealed{width:min(100%,180px);aspect-ratio:5/9;background:#171717 url(assets/oracle/threshold/card-back.svg) center/100% 100% no-repeat;color:transparent;border:0;border-radius:6px}
 #oracle-selection .fan button{min-width:55px;width:55px;height:auto;aspect-ratio:5/9;background:#171717 url(assets/oracle/threshold/card-back.svg) center/100% 100% no-repeat;color:transparent;border:0;padding:0}
+.oracle-gallery{margin-bottom:16px}.oracle-gallery summary{cursor:pointer;color:#e8d4a2;font-weight:600}.oracle-gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px;justify-items:center;margin-top:16px}.oracle-gallery-grid .oracle-face.framed{width:100%;max-width:180px}
